@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-28T14:35:42.042501+00:00",
+ "generated": "2026-12-01T11:32:18.551911+00:00",
  "assumptions": {
   "floor": 2000000.0,
   "ipo_value": 500000000.0,
@@ -4304,28 +4304,28 @@
   "note": "HOLDOUT ALREADY SPENT - this is the cached single-touch result, not a re-run."
  },
  "live": {
-  "generated": "2026-11-28T14:35:20.170253+00:00",
+  "generated": "2026-12-01T11:32:14.818376+00:00",
   "model": "round-4 Form D model",
   "days": [
+   "2026-11-30",
    "2026-11-27",
    "2026-11-26",
    "2026-11-25",
-   "2026-11-24",
-   "2026-11-23"
+   "2026-11-24"
   ],
-  "filings_seen": 615,
-  "scored": 27,
+  "filings_seen": 591,
+  "scored": 22,
   "rule_picks": 3,
   "dropped": {
-   "fund_like": 361,
+   "fund_like": 358,
    "parse_failed": 0,
    "amendment": 0,
-   "not_startup": 213,
-   "size_out_of_range": 14,
-   "not_first_raise": 8
+   "not_startup": 199,
+   "size_out_of_range": 12,
+   "not_first_raise": 7
   },
   "fetch": {
-   "calls": 259,
+   "calls": 238,
    "failed": 1,
    "throttled_429": 0
   },
@@ -4436,58 +4436,6 @@
     "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2128177&type=D"
    },
    {
-    "filed": "20261123",
-    "cik": "2165471",
-    "name": "InfraVana Inc",
-    "city": "SAN FRANCISCO",
-    "state": "CA",
-    "industry": "Other Technology",
-    "amount": 6749989.0,
-    "first_raise": true,
-    "quality_pct": 0.869,
-    "p_growth20": 0.1815,
-    "p_exit": 0.0621,
-    "cheap_half": false,
-    "rule_pick": false,
-    "signals": {
-     "vc_director": 0,
-     "serial_exec": 0,
-     "exec_prior_scaleup": 0,
-     "board_pro": 0,
-     "hub": 1,
-     "de_out_of_state": 1,
-     "broker": 0,
-     "rule506c": 0
-    },
-    "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2165471&type=D"
-   },
-   {
-    "filed": "20261123",
-    "cik": "2166029",
-    "name": "Alljoined, Inc.",
-    "city": "SAN FRANCISCO",
-    "state": "CA",
-    "industry": "Other Technology",
-    "amount": 16185000.0,
-    "first_raise": true,
-    "quality_pct": 0.841,
-    "p_growth20": 0.2971,
-    "p_exit": 0.1083,
-    "cheap_half": false,
-    "rule_pick": false,
-    "signals": {
-     "vc_director": 0,
-     "serial_exec": 0,
-     "exec_prior_scaleup": 0,
-     "board_pro": 1,
-     "hub": 1,
-     "de_out_of_state": 1,
-     "broker": 0,
-     "rule506c": 0
-    },
-    "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2166029&type=D"
-   },
-   {
     "filed": "20261125",
     "cik": "2025422",
     "name": "OTTO dms, Inc.",
@@ -4514,30 +4462,30 @@
     "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2025422&type=D"
    },
    {
-    "filed": "20261123",
-    "cik": "2165748",
-    "name": "Omniloy, Inc.",
-    "city": "ROCHESTER",
+    "filed": "20261130",
+    "cik": "2161214",
+    "name": "Great Many, Inc.",
+    "city": "NEW YORK",
     "state": "NY",
-    "industry": "Other Technology",
-    "amount": 9644987.0,
+    "industry": "Other Health Care",
+    "amount": 7799984.0,
     "first_raise": true,
-    "quality_pct": 0.758,
-    "p_growth20": 0.2202,
-    "p_exit": 0.0529,
+    "quality_pct": 0.709,
+    "p_growth20": 0.2264,
+    "p_exit": 0.0458,
     "cheap_half": false,
     "rule_pick": false,
     "signals": {
-     "vc_director": 0,
-     "serial_exec": 0,
+     "vc_director": 1,
+     "serial_exec": 1,
      "exec_prior_scaleup": 0,
-     "board_pro": 0,
-     "hub": 0,
+     "board_pro": 1,
+     "hub": 1,
      "de_out_of_state": 1,
      "broker": 0,
      "rule506c": 0
     },
-    "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2165748&type=D"
+    "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2161214&type=D"
    },
    {
     "filed": "20261124",
@@ -4566,32 +4514,6 @@
     "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2104727&type=D"
    },
    {
-    "filed": "20261123",
-    "cik": "2047090",
-    "name": "Apolo Cloud Inc.",
-    "city": "FORT LAUDERDALE",
-    "state": "FL",
-    "industry": "Other Technology",
-    "amount": 1000000.0,
-    "first_raise": false,
-    "quality_pct": 0.632,
-    "p_growth20": 0.0466,
-    "p_exit": 0.0323,
-    "cheap_half": true,
-    "rule_pick": false,
-    "signals": {
-     "vc_director": 1,
-     "serial_exec": 1,
-     "exec_prior_scaleup": 0,
-     "board_pro": 1,
-     "hub": 0,
-     "de_out_of_state": 1,
-     "broker": 0,
-     "rule506c": 0
-    },
-    "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2047090&type=D"
-   },
-   {
     "filed": "20261125",
     "cik": "2166989",
     "name": "Fynancial, Inc.",
@@ -4616,58 +4538,6 @@
      "rule506c": 0
     },
     "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2166989&type=D"
-   },
-   {
-    "filed": "20261123",
-    "cik": "2069196",
-    "name": "next robot inc",
-    "city": "CHINO HILLS",
-    "state": "CA",
-    "industry": "Other Technology",
-    "amount": 5109178.0,
-    "first_raise": false,
-    "quality_pct": 0.502,
-    "p_growth20": 0.1001,
-    "p_exit": 0.0357,
-    "cheap_half": false,
-    "rule_pick": false,
-    "signals": {
-     "vc_director": 0,
-     "serial_exec": 1,
-     "exec_prior_scaleup": 0,
-     "board_pro": 1,
-     "hub": 0,
-     "de_out_of_state": 1,
-     "broker": 0,
-     "rule506c": 0
-    },
-    "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2069196&type=D"
-   },
-   {
-    "filed": "20261123",
-    "cik": "2146457",
-    "name": "Yaven, Inc.",
-    "city": "NEW YORK",
-    "state": "NY",
-    "industry": "Other Technology",
-    "amount": 250000.0,
-    "first_raise": true,
-    "quality_pct": 0.455,
-    "p_growth20": 0.0123,
-    "p_exit": 0.0268,
-    "cheap_half": true,
-    "rule_pick": false,
-    "signals": {
-     "vc_director": 0,
-     "serial_exec": 0,
-     "exec_prior_scaleup": 0,
-     "board_pro": 0,
-     "hub": 1,
-     "de_out_of_state": 1,
-     "broker": 0,
-     "rule506c": 0
-    },
-    "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2146457&type=D"
    },
    {
     "filed": "20261124",
@@ -4826,56 +4696,30 @@
     "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2165089&type=D"
    },
    {
-    "filed": "20261123",
-    "cik": "2166007",
-    "name": "Maine Advanced Systems Group Inc.",
-    "city": "PORTLAND",
-    "state": "ME",
+    "filed": "20261130",
+    "cik": "2124039",
+    "name": "Intelligent Legal Solutions (ILS), Inc.",
+    "city": "DOVER",
+    "state": "DE",
     "industry": "Other Technology",
-    "amount": 2000000.0,
-    "first_raise": true,
-    "quality_pct": 0.234,
-    "p_growth20": 0.0613,
-    "p_exit": 0.0184,
+    "amount": 10749993.0,
+    "first_raise": false,
+    "quality_pct": 0.246,
+    "p_growth20": 0.2221,
+    "p_exit": 0.0173,
     "cheap_half": false,
     "rule_pick": false,
     "signals": {
-     "vc_director": 0,
-     "serial_exec": 0,
+     "vc_director": 1,
+     "serial_exec": 1,
      "exec_prior_scaleup": 0,
      "board_pro": 0,
      "hub": 0,
-     "de_out_of_state": 1,
+     "de_out_of_state": 0,
      "broker": 0,
      "rule506c": 0
     },
-    "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2166007&type=D"
-   },
-   {
-    "filed": "20261123",
-    "cik": "2166360",
-    "name": "Branchpoints, Inc.",
-    "city": "HAVERFORD",
-    "state": "PA",
-    "industry": "Other Technology",
-    "amount": 200000.0,
-    "first_raise": true,
-    "quality_pct": 0.179,
-    "p_growth20": 0.0088,
-    "p_exit": 0.0145,
-    "cheap_half": true,
-    "rule_pick": false,
-    "signals": {
-     "vc_director": 0,
-     "serial_exec": 0,
-     "exec_prior_scaleup": 0,
-     "board_pro": 0,
-     "hub": 0,
-     "de_out_of_state": 1,
-     "broker": 0,
-     "rule506c": 0
-    },
-    "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2166360&type=D"
+    "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2124039&type=D"
    },
    {
     "filed": "20261124",
@@ -4904,18 +4748,18 @@
     "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2166702&type=D"
    },
    {
-    "filed": "20261123",
-    "cik": "2166588",
-    "name": "MAVEN APP, INC",
-    "city": "NEWARK",
+    "filed": "20261130",
+    "cik": "2165638",
+    "name": "Trimyxs, Inc.",
+    "city": "DOVER",
     "state": "DE",
-    "industry": "Computers",
-    "amount": 5000000.0,
+    "industry": "Manufacturing",
+    "amount": 100000.0,
     "first_raise": true,
-    "quality_pct": 0.127,
-    "p_growth20": 0.0629,
-    "p_exit": 0.0273,
-    "cheap_half": false,
+    "quality_pct": 0.123,
+    "p_growth20": 0.0029,
+    "p_exit": 0.0114,
+    "cheap_half": true,
     "rule_pick": false,
     "signals": {
      "vc_director": 0,
@@ -4927,7 +4771,7 @@
      "broker": 0,
      "rule506c": 0
     },
-    "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2166588&type=D"
+    "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2165638&type=D"
    },
    {
     "filed": "20261125",
@@ -4954,6 +4798,32 @@
      "rule506c": 0
     },
     "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2111756&type=D"
+   },
+   {
+    "filed": "20261130",
+    "cik": "2087718",
+    "name": "Hardshell Inc",
+    "city": "Charlottesville",
+    "state": "VA",
+    "industry": "Other",
+    "amount": 4249998.0,
+    "first_raise": false,
+    "quality_pct": 0.105,
+    "p_growth20": 0.0625,
+    "p_exit": 0.023,
+    "cheap_half": false,
+    "rule_pick": false,
+    "signals": {
+     "vc_director": 0,
+     "serial_exec": 1,
+     "exec_prior_scaleup": 0,
+     "board_pro": 1,
+     "hub": 0,
+     "de_out_of_state": 0,
+     "broker": 0,
+     "rule506c": 0
+    },
+    "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2087718&type=D"
    },
    {
     "filed": "20261125",
@@ -5008,30 +4878,30 @@
     "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2051333&type=D"
    },
    {
-    "filed": "20261123",
-    "cik": "2022735",
-    "name": "FrontRace Inc.",
-    "city": "BOCA RATON",
-    "state": "FL",
-    "industry": "Other",
-    "amount": 1090000.0,
-    "first_raise": false,
-    "quality_pct": 0.061,
-    "p_growth20": 0.0218,
-    "p_exit": 0.0173,
+    "filed": "20261130",
+    "cik": "2167394",
+    "name": "Lawvek AI, Inc.",
+    "city": "DOVER",
+    "state": "DE",
+    "industry": "Other Technology",
+    "amount": 309999.0,
+    "first_raise": true,
+    "quality_pct": 0.049,
+    "p_growth20": 0.012,
+    "p_exit": 0.008,
     "cheap_half": true,
     "rule_pick": false,
     "signals": {
      "vc_director": 0,
-     "serial_exec": 1,
+     "serial_exec": 0,
      "exec_prior_scaleup": 0,
-     "board_pro": 1,
+     "board_pro": 0,
      "hub": 0,
      "de_out_of_state": 0,
      "broker": 0,
      "rule506c": 0
     },
-    "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2022735&type=D"
+    "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2167394&type=D"
    }
   ]
  },
