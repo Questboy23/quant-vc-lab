@@ -395,3 +395,18 @@ filed,cik,name,state,industry,amount,first_raise,quality_pct,p_growth20,p_exit,r
 20261130,2165638,Trimyxs  Inc.,DE,Manufacturing,100000.0,True,0.123,0.0029,0.0114,False,2026-12-01
 20261130,2087718,Hardshell Inc,VA,Other,4249998.0,False,0.105,0.0625,0.023,False,2026-12-01
 20261130,2167394,Lawvek AI  Inc.,DE,Other Technology,309999.0,True,0.049,0.012,0.008,False,2026-12-01
+20261201,2166467,BRILL Neurotech  Inc.,IL,Biotechnology,1750000.0,True,0.94,0.1088,0.0504,True,2026-12-02
+20261201,2167622,Clema Inc.,CA,Other,1714000.0,True,0.905,0.0852,0.0501,True,2026-12-02
+20261201,2165307,Intrafield Inc.,CA,Other Technology,1000000.0,True,0.648,0.0491,0.0391,True,2026-12-02
+20261201,2167433,MiramBio  Inc.,MA,Biotechnology,2800000.0,True,0.999,0.3227,0.2132,False,2026-12-02
+20261201,2167426,BellatrixBio  Inc.,MA,Biotechnology,12450000.0,True,0.996,0.5986,0.26,False,2026-12-02
+20261201,1955319,Nexo Therapeutics  Inc.,MA,Biotechnology,7800000.0,False,0.996,0.4309,0.2074,False,2026-12-02
+20261201,2015593,BioDynamik  Inc.,CA,Biotechnology,3500000.0,False,0.947,0.1625,0.0637,False,2026-12-02
+20261201,2116458,Aevius Labs  Inc.,MA,Other Technology,19999996.0,False,0.946,0.4862,0.1274,False,2026-12-02
+20261201,2113647,One Dosh Inc.,NY,Other Technology,6654210.0,False,0.776,0.1462,0.0573,False,2026-12-02
+20261201,2167178,Animas Corporation/DE,NM,Other,2400000.0,True,0.758,0.1246,0.0295,False,2026-12-02
+20261201,2130440,Swarm Defense Technologies  Inc.,MI,Other Technology,9000000.0,False,0.713,0.2348,0.0353,False,2026-12-02
+20261201,1983869,Seek Laboratories  Inc.,UT,Other Technology,500000.0,False,0.597,0.0349,0.0256,False,2026-12-02
+20261201,2070435,Talk Dog  Inc.,NJ,Other Technology,700000.0,False,0.41,0.0247,0.0236,False,2026-12-02
+20261201,2039044,Pinpoint Analytics Inc.,NJ,Other Technology,1050000.0,False,0.06,0.0228,0.0158,False,2026-12-02
+20261201,2167135,BLACKSTAR BRANDS GROUP INC.,CA,Other,2500000.0,True,0.026,0.029,0.0133,False,2026-12-02
