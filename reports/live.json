@@ -1,27 +1,27 @@
 {
- "generated": "2026-12-03T11:33:41.638371+00:00",
+ "generated": "2026-12-04T12:21:46.249956+00:00",
  "model": "round-4 Form D model",
  "days": [
+  "2026-12-03",
   "2026-12-02",
   "2026-12-01",
   "2026-11-30",
-  "2026-11-27",
-  "2026-11-26"
+  "2026-11-27"
  ],
- "filings_seen": 632,
- "scored": 29,
- "rule_picks": 4,
+ "filings_seen": 808,
+ "scored": 39,
+ "rule_picks": 5,
  "dropped": {
-  "fund_like": 396,
+  "fund_like": 482,
   "parse_failed": 0,
   "amendment": 0,
-  "not_startup": 193,
-  "size_out_of_range": 14,
-  "not_first_raise": 11
+  "not_startup": 269,
+  "size_out_of_range": 18,
+  "not_first_raise": 15
  },
  "fetch": {
-  "calls": 241,
-  "failed": 1,
+  "calls": 331,
+  "failed": 0,
   "throttled_429": 0
  },
  "rule": "first Form D, raise below $2.0M, quality score in the top half",
@@ -77,6 +77,32 @@
     "rule506c": 0
    },
    "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2167622&type=D"
+  },
+  {
+   "filed": "20261203",
+   "cik": "2167266",
+   "name": "Kihana, Inc.",
+   "city": "SAN MATEO",
+   "state": "CA",
+   "industry": "Other Technology",
+   "amount": 1145000.0,
+   "first_raise": true,
+   "quality_pct": 0.855,
+   "p_growth20": 0.0675,
+   "p_exit": 0.0429,
+   "cheap_half": true,
+   "rule_pick": true,
+   "signals": {
+    "vc_director": 0,
+    "serial_exec": 0,
+    "exec_prior_scaleup": 0,
+    "board_pro": 0,
+    "hub": 1,
+    "de_out_of_state": 1,
+    "broker": 0,
+    "rule506c": 0
+   },
+   "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2167266&type=D"
   },
   {
    "filed": "20261201",
@@ -209,6 +235,58 @@
    "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1955319&type=D"
   },
   {
+   "filed": "20261203",
+   "cik": "2109704",
+   "name": "Ventaris Surgical, Inc.",
+   "city": "SAN CARLOS",
+   "state": "CA",
+   "industry": "Biotechnology",
+   "amount": 17999997.0,
+   "first_raise": false,
+   "quality_pct": 0.994,
+   "p_growth20": 0.5586,
+   "p_exit": 0.1947,
+   "cheap_half": false,
+   "rule_pick": false,
+   "signals": {
+    "vc_director": 0,
+    "serial_exec": 1,
+    "exec_prior_scaleup": 1,
+    "board_pro": 1,
+    "hub": 1,
+    "de_out_of_state": 1,
+    "broker": 0,
+    "rule506c": 0
+   },
+   "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2109704&type=D"
+  },
+  {
+   "filed": "20261203",
+   "cik": "2168463",
+   "name": "ExtRNA, Inc.",
+   "city": "SOMERVILLE",
+   "state": "MA",
+   "industry": "Biotechnology",
+   "amount": 19012451.0,
+   "first_raise": true,
+   "quality_pct": 0.987,
+   "p_growth20": 0.5748,
+   "p_exit": 0.2745,
+   "cheap_half": false,
+   "rule_pick": false,
+   "signals": {
+    "vc_director": 1,
+    "serial_exec": 0,
+    "exec_prior_scaleup": 0,
+    "board_pro": 1,
+    "hub": 1,
+    "de_out_of_state": 1,
+    "broker": 0,
+    "rule506c": 0
+   },
+   "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2168463&type=D"
+  },
+  {
    "filed": "20261201",
    "cik": "2015593",
    "name": "BioDynamik, Inc.",
@@ -259,6 +337,32 @@
     "rule506c": 0
    },
    "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2116458&type=D"
+  },
+  {
+   "filed": "20261203",
+   "cik": "2095903",
+   "name": "AiStrike, Inc.",
+   "city": "DUBLIN",
+   "state": "CA",
+   "industry": "Other Technology",
+   "amount": 3200000.0,
+   "first_raise": false,
+   "quality_pct": 0.907,
+   "p_growth20": 0.1132,
+   "p_exit": 0.0495,
+   "cheap_half": false,
+   "rule_pick": false,
+   "signals": {
+    "vc_director": 0,
+    "serial_exec": 1,
+    "exec_prior_scaleup": 0,
+    "board_pro": 0,
+    "hub": 1,
+    "de_out_of_state": 1,
+    "broker": 0,
+    "rule506c": 0
+   },
+   "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2095903&type=D"
   },
   {
    "filed": "20261127",
@@ -521,6 +625,32 @@
    "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1983869&type=D"
   },
   {
+   "filed": "20261203",
+   "cik": "2137638",
+   "name": "Rubisc, Inc.",
+   "city": "COLLEGE STATION",
+   "state": "TX",
+   "industry": "Other Technology",
+   "amount": 500000.0,
+   "first_raise": false,
+   "quality_pct": 0.539,
+   "p_growth20": 0.0311,
+   "p_exit": 0.0263,
+   "cheap_half": true,
+   "rule_pick": false,
+   "signals": {
+    "vc_director": 1,
+    "serial_exec": 1,
+    "exec_prior_scaleup": 0,
+    "board_pro": 1,
+    "hub": 0,
+    "de_out_of_state": 1,
+    "broker": 0,
+    "rule506c": 0
+   },
+   "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2137638&type=D"
+  },
+  {
    "filed": "20261202",
    "cik": "2168047",
    "name": "Flintspark Therapeutics, Inc.",
@@ -649,6 +779,136 @@
     "rule506c": 0
    },
    "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2141122&type=D"
+  },
+  {
+   "filed": "20261203",
+   "cik": "2168283",
+   "name": "Renoverse AI, Corp",
+   "city": "MOUNT PLEASANT",
+   "state": "SC",
+   "industry": "Other Technology",
+   "amount": 250000.0,
+   "first_raise": true,
+   "quality_pct": 0.228,
+   "p_growth20": 0.0155,
+   "p_exit": 0.0095,
+   "cheap_half": true,
+   "rule_pick": false,
+   "signals": {
+    "vc_director": 0,
+    "serial_exec": 0,
+    "exec_prior_scaleup": 0,
+    "board_pro": 0,
+    "hub": 0,
+    "de_out_of_state": 1,
+    "broker": 0,
+    "rule506c": 0
+   },
+   "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2168283&type=D"
+  },
+  {
+   "filed": "20261203",
+   "cik": "2080992",
+   "name": "Power Locker USA iNC.",
+   "city": "BEDMINSTER",
+   "state": "NJ",
+   "industry": "Other Health Care",
+   "amount": 300000.0,
+   "first_raise": false,
+   "quality_pct": 0.17,
+   "p_growth20": 0.0135,
+   "p_exit": 0.0093,
+   "cheap_half": true,
+   "rule_pick": false,
+   "signals": {
+    "vc_director": 0,
+    "serial_exec": 1,
+    "exec_prior_scaleup": 0,
+    "board_pro": 1,
+    "hub": 0,
+    "de_out_of_state": 1,
+    "broker": 0,
+    "rule506c": 0
+   },
+   "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2080992&type=D"
+  },
+  {
+   "filed": "20261203",
+   "cik": "2158391",
+   "name": "Land Ledger Group, Inc.",
+   "city": "CUMMING",
+   "state": "IA",
+   "industry": "Other",
+   "amount": 500000.0,
+   "first_raise": true,
+   "quality_pct": 0.162,
+   "p_growth20": 0.0194,
+   "p_exit": 0.0158,
+   "cheap_half": true,
+   "rule_pick": false,
+   "signals": {
+    "vc_director": 0,
+    "serial_exec": 0,
+    "exec_prior_scaleup": 0,
+    "board_pro": 0,
+    "hub": 0,
+    "de_out_of_state": 1,
+    "broker": 0,
+    "rule506c": 0
+   },
+   "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2158391&type=D"
+  },
+  {
+   "filed": "20261203",
+   "cik": "2168428",
+   "name": "Novara Materials, Inc.",
+   "city": "COLUMBUS",
+   "state": "OH",
+   "industry": "Manufacturing",
+   "amount": 3050000.0,
+   "first_raise": true,
+   "quality_pct": 0.138,
+   "p_growth20": 0.0511,
+   "p_exit": 0.024,
+   "cheap_half": false,
+   "rule_pick": false,
+   "signals": {
+    "vc_director": 0,
+    "serial_exec": 0,
+    "exec_prior_scaleup": 0,
+    "board_pro": 0,
+    "hub": 0,
+    "de_out_of_state": 1,
+    "broker": 0,
+    "rule506c": 0
+   },
+   "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2168428&type=D"
+  },
+  {
+   "filed": "20261203",
+   "cik": "2166996",
+   "name": "Brine AI, Inc.",
+   "city": "MIAMI",
+   "state": "FL",
+   "industry": "Other Technology",
+   "amount": 599999.0,
+   "first_raise": true,
+   "quality_pct": 0.128,
+   "p_growth20": 0.0284,
+   "p_exit": 0.0119,
+   "cheap_half": true,
+   "rule_pick": false,
+   "signals": {
+    "vc_director": 0,
+    "serial_exec": 0,
+    "exec_prior_scaleup": 0,
+    "board_pro": 0,
+    "hub": 0,
+    "de_out_of_state": 1,
+    "broker": 0,
+    "rule506c": 0
+   },
+   "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2166996&type=D"
   },
   {
    "filed": "20261130",
