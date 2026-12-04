@@ -4,6 +4,7 @@ Tests hypotheses about which startups make venture investors money, on the Crunc
 export (non-commercial licence) plus SEC Form D. Published read-only at reedsmoneymaker23.com/vc
 (branch `feature/quant-vc-lab` of ~/kalshi-paper).
 
+    uv venv .venv && uv pip install --python .venv/bin/python -r requirements.txt
     make data      # clone Crunchbase export, fetch SEC Form D data sets 2008-2012
     make vc        # everything: panel -> hypotheses (Holm + leakage) -> strategy -> snapshot
     make rebuild   # same, rebuilding the panel from raw first
