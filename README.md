@@ -1,8 +1,7 @@
 # Quant VC Lab
 
 Tests hypotheses about which startups make venture investors money, on the Crunchbase 2015
-export (non-commercial licence) plus SEC Form D. Published read-only at reedsmoneymaker23.com/vc
-(branch `feature/quant-vc-lab` of ~/kalshi-paper).
+export (non-commercial licence) plus SEC Form D.
 
     uv venv .venv && uv pip install --python .venv/bin/python -r requirements.txt
     make data      # clone Crunchbase export, fetch SEC Form D data sets 2008-2012
