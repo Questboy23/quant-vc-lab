@@ -428,3 +428,14 @@ filed,cik,name,state,industry,amount,first_raise,quality_pct,p_growth20,p_exit,r
 20261203,2158391,Land Ledger Group  Inc.,IA,Other,500000.0,True,0.162,0.0194,0.0158,False,2026-12-04
 20261203,2168428,Novara Materials  Inc.,OH,Manufacturing,3050000.0,True,0.138,0.0511,0.024,False,2026-12-04
 20261203,2166996,Brine AI  Inc.,FL,Other Technology,599999.0,True,0.128,0.0284,0.0119,False,2026-12-04
+20261204,2020104,BANIQL CORP.,CA,Manufacturing,200000.0,True,0.5,0.0128,0.0275,True,2026-12-05
+20261204,1958777,FibroBiologics  Inc.,TX,Pharmaceuticals,545000.0,False,0.951,0.0589,0.1116,False,2026-12-05
+20261204,2167671,Recast Systems Inc.,CA,Other,18843383.0,True,0.787,0.3404,0.0718,False,2026-12-05
+20261204,2168588,PacePoint Medical Inc.,CA,Other Health Care,5820000.0,True,0.719,0.215,0.038,False,2026-12-05
+20261204,2167799,Regime Labs Inc.,DE,Other Technology,7780000.0,True,0.651,0.1611,0.0404,False,2026-12-05
+20261204,2167384,Symbiosis Technologies  Inc.,MA,Other,9294935.0,True,0.614,0.2417,0.0412,False,2026-12-05
+20261204,1961262,Piezo Therapeutics  Inc.,GA,Other Health Care,1000000.0,False,0.415,0.0561,0.0178,False,2026-12-05
+20261204,1961262,Piezo Therapeutics  Inc.,GA,Other Health Care,500000.0,False,0.337,0.0329,0.0145,False,2026-12-05
+20261204,2168634,Plexera Networks  Inc,TX,Telecommunications,150000.0,True,0.204,0.0092,0.0143,False,2026-12-05
+20261204,1961262,Piezo Therapeutics  Inc.,GA,Other Health Care,100000.0,False,0.202,0.0085,0.0093,False,2026-12-05
+20261204,2055215,Cura Inc.,CA,Other Technology,500000.0,False,0.188,0.0118,0.0189,False,2026-12-05

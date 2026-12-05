@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T12:26:14.656548+00:00",
+ "generated": "2026-12-05T11:53:05.753919+00:00",
  "assumptions": {
   "floor": 2000000.0,
   "ipo_value": 500000000.0,
@@ -4304,28 +4304,28 @@
   "note": "HOLDOUT ALREADY SPENT - this is the cached single-touch result, not a re-run."
  },
  "live": {
-  "generated": "2026-12-04T12:21:46.249956+00:00",
+  "generated": "2026-12-05T11:51:24.195887+00:00",
   "model": "round-4 Form D model",
   "days": [
+   "2026-12-04",
    "2026-12-03",
    "2026-12-02",
    "2026-12-01",
-   "2026-11-30",
-   "2026-11-27"
+   "2026-11-30"
   ],
-  "filings_seen": 808,
-  "scored": 39,
-  "rule_picks": 5,
+  "filings_seen": 903,
+  "scored": 49,
+  "rule_picks": 6,
   "dropped": {
-   "fund_like": 482,
+   "fund_like": 527,
    "parse_failed": 0,
    "amendment": 0,
-   "not_startup": 269,
-   "size_out_of_range": 18,
-   "not_first_raise": 15
+   "not_startup": 308,
+   "size_out_of_range": 19,
+   "not_first_raise": 19
   },
   "fetch": {
-   "calls": 331,
+   "calls": 381,
    "failed": 0,
    "throttled_429": 0
   },
@@ -4462,6 +4462,32 @@
     "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2161171&type=D"
    },
    {
+    "filed": "20261204",
+    "cik": "2020104",
+    "name": "BANIQL CORP.",
+    "city": "San Jose",
+    "state": "CA",
+    "industry": "Manufacturing",
+    "amount": 200000.0,
+    "first_raise": true,
+    "quality_pct": 0.5,
+    "p_growth20": 0.0128,
+    "p_exit": 0.0275,
+    "cheap_half": true,
+    "rule_pick": true,
+    "signals": {
+     "vc_director": 0,
+     "serial_exec": 0,
+     "exec_prior_scaleup": 0,
+     "board_pro": 0,
+     "hub": 1,
+     "de_out_of_state": 1,
+     "broker": 0,
+     "rule506c": 0
+    },
+    "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2020104&type=D"
+   },
+   {
     "filed": "20261201",
     "cik": "2167433",
     "name": "MiramBio, Inc.",
@@ -4592,6 +4618,32 @@
     "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2168463&type=D"
    },
    {
+    "filed": "20261204",
+    "cik": "1958777",
+    "name": "FibroBiologics, Inc.",
+    "city": "HOUSTON",
+    "state": "TX",
+    "industry": "Pharmaceuticals",
+    "amount": 545000.0,
+    "first_raise": false,
+    "quality_pct": 0.951,
+    "p_growth20": 0.0589,
+    "p_exit": 0.1116,
+    "cheap_half": true,
+    "rule_pick": false,
+    "signals": {
+     "vc_director": 1,
+     "serial_exec": 1,
+     "exec_prior_scaleup": 1,
+     "board_pro": 1,
+     "hub": 0,
+     "de_out_of_state": 1,
+     "broker": 0,
+     "rule506c": 0
+    },
+    "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1958777&type=D"
+   },
+   {
     "filed": "20261201",
     "cik": "2015593",
     "name": "BioDynamik, Inc.",
@@ -4670,32 +4722,6 @@
     "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2095903&type=D"
    },
    {
-    "filed": "20261127",
-    "cik": "2128177",
-    "name": "Platform Golf, Ltd.",
-    "city": "NEEDHAM",
-    "state": "MA",
-    "industry": "Other Technology",
-    "amount": 975000.0,
-    "first_raise": false,
-    "quality_pct": 0.888,
-    "p_growth20": 0.0807,
-    "p_exit": 0.0422,
-    "cheap_half": true,
-    "rule_pick": false,
-    "signals": {
-     "vc_director": 1,
-     "serial_exec": 1,
-     "exec_prior_scaleup": 0,
-     "board_pro": 1,
-     "hub": 1,
-     "de_out_of_state": 1,
-     "broker": 0,
-     "rule506c": 0
-    },
-    "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2128177&type=D"
-   },
-   {
     "filed": "20261202",
     "cik": "2167839",
     "name": "EraDrive, Inc.",
@@ -4720,6 +4746,32 @@
      "rule506c": 0
     },
     "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2167839&type=D"
+   },
+   {
+    "filed": "20261204",
+    "cik": "2167671",
+    "name": "Recast Systems Inc.",
+    "city": "SAN FRANCISCO",
+    "state": "CA",
+    "industry": "Other",
+    "amount": 18843383.0,
+    "first_raise": true,
+    "quality_pct": 0.787,
+    "p_growth20": 0.3404,
+    "p_exit": 0.0718,
+    "cheap_half": false,
+    "rule_pick": false,
+    "signals": {
+     "vc_director": 1,
+     "serial_exec": 0,
+     "exec_prior_scaleup": 0,
+     "board_pro": 0,
+     "hub": 1,
+     "de_out_of_state": 1,
+     "broker": 0,
+     "rule506c": 0
+    },
+    "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2167671&type=D"
    },
    {
     "filed": "20261201",
@@ -4772,6 +4824,32 @@
      "rule506c": 0
     },
     "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2167178&type=D"
+   },
+   {
+    "filed": "20261204",
+    "cik": "2168588",
+    "name": "PacePoint Medical Inc.",
+    "city": "PETALUMA",
+    "state": "CA",
+    "industry": "Other Health Care",
+    "amount": 5820000.0,
+    "first_raise": true,
+    "quality_pct": 0.719,
+    "p_growth20": 0.215,
+    "p_exit": 0.038,
+    "cheap_half": false,
+    "rule_pick": false,
+    "signals": {
+     "vc_director": 0,
+     "serial_exec": 0,
+     "exec_prior_scaleup": 0,
+     "board_pro": 0,
+     "hub": 1,
+     "de_out_of_state": 1,
+     "broker": 0,
+     "rule506c": 0
+    },
+    "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2168588&type=D"
    },
    {
     "filed": "20261201",
@@ -4878,6 +4956,32 @@
     "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2092692&type=D"
    },
    {
+    "filed": "20261204",
+    "cik": "2167799",
+    "name": "Regime Labs Inc.",
+    "city": "DOVER",
+    "state": "DE",
+    "industry": "Other Technology",
+    "amount": 7780000.0,
+    "first_raise": true,
+    "quality_pct": 0.651,
+    "p_growth20": 0.1611,
+    "p_exit": 0.0404,
+    "cheap_half": false,
+    "rule_pick": false,
+    "signals": {
+     "vc_director": 0,
+     "serial_exec": 0,
+     "exec_prior_scaleup": 0,
+     "board_pro": 0,
+     "hub": 0,
+     "de_out_of_state": 0,
+     "broker": 0,
+     "rule506c": 0
+    },
+    "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2167799&type=D"
+   },
+   {
     "filed": "20261202",
     "cik": "2167894",
     "name": "Bath City Holding Co",
@@ -4902,6 +5006,32 @@
      "rule506c": 0
     },
     "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2167894&type=D"
+   },
+   {
+    "filed": "20261204",
+    "cik": "2167384",
+    "name": "Symbiosis Technologies, Inc.",
+    "city": "Cambridge",
+    "state": "MA",
+    "industry": "Other",
+    "amount": 9294935.0,
+    "first_raise": true,
+    "quality_pct": 0.614,
+    "p_growth20": 0.2417,
+    "p_exit": 0.0412,
+    "cheap_half": false,
+    "rule_pick": false,
+    "signals": {
+     "vc_director": 0,
+     "serial_exec": 0,
+     "exec_prior_scaleup": 0,
+     "board_pro": 0,
+     "hub": 1,
+     "de_out_of_state": 1,
+     "broker": 0,
+     "rule506c": 0
+    },
+    "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2167384&type=D"
    },
    {
     "filed": "20261201",
@@ -5008,6 +5138,32 @@
     "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2146609&type=D"
    },
    {
+    "filed": "20261204",
+    "cik": "1961262",
+    "name": "Piezo Therapeutics, Inc.",
+    "city": "CUMMING",
+    "state": "GA",
+    "industry": "Other Health Care",
+    "amount": 1000000.0,
+    "first_raise": false,
+    "quality_pct": 0.415,
+    "p_growth20": 0.0561,
+    "p_exit": 0.0178,
+    "cheap_half": true,
+    "rule_pick": false,
+    "signals": {
+     "vc_director": 0,
+     "serial_exec": 1,
+     "exec_prior_scaleup": 0,
+     "board_pro": 0,
+     "hub": 0,
+     "de_out_of_state": 1,
+     "broker": 0,
+     "rule506c": 0
+    },
+    "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1961262&type=D"
+   },
+   {
     "filed": "20261201",
     "cik": "2070435",
     "name": "Talk Dog, Inc.",
@@ -5032,6 +5188,32 @@
      "rule506c": 0
     },
     "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2070435&type=D"
+   },
+   {
+    "filed": "20261204",
+    "cik": "1961262",
+    "name": "Piezo Therapeutics, Inc.",
+    "city": "CUMMING",
+    "state": "GA",
+    "industry": "Other Health Care",
+    "amount": 500000.0,
+    "first_raise": false,
+    "quality_pct": 0.337,
+    "p_growth20": 0.0329,
+    "p_exit": 0.0145,
+    "cheap_half": true,
+    "rule_pick": false,
+    "signals": {
+     "vc_director": 0,
+     "serial_exec": 1,
+     "exec_prior_scaleup": 0,
+     "board_pro": 0,
+     "hub": 0,
+     "de_out_of_state": 1,
+     "broker": 0,
+     "rule506c": 0
+    },
+    "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1961262&type=D"
    },
    {
     "filed": "20261130",
@@ -5110,6 +5292,84 @@
      "rule506c": 0
     },
     "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2168283&type=D"
+   },
+   {
+    "filed": "20261204",
+    "cik": "2168634",
+    "name": "Plexera Networks, Inc",
+    "city": "FRISCO",
+    "state": "TX",
+    "industry": "Telecommunications",
+    "amount": 150000.0,
+    "first_raise": true,
+    "quality_pct": 0.204,
+    "p_growth20": 0.0092,
+    "p_exit": 0.0143,
+    "cheap_half": true,
+    "rule_pick": false,
+    "signals": {
+     "vc_director": 0,
+     "serial_exec": 0,
+     "exec_prior_scaleup": 0,
+     "board_pro": 0,
+     "hub": 0,
+     "de_out_of_state": 0,
+     "broker": 0,
+     "rule506c": 0
+    },
+    "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2168634&type=D"
+   },
+   {
+    "filed": "20261204",
+    "cik": "1961262",
+    "name": "Piezo Therapeutics, Inc.",
+    "city": "CUMMING",
+    "state": "GA",
+    "industry": "Other Health Care",
+    "amount": 100000.0,
+    "first_raise": false,
+    "quality_pct": 0.202,
+    "p_growth20": 0.0085,
+    "p_exit": 0.0093,
+    "cheap_half": true,
+    "rule_pick": false,
+    "signals": {
+     "vc_director": 0,
+     "serial_exec": 1,
+     "exec_prior_scaleup": 0,
+     "board_pro": 0,
+     "hub": 0,
+     "de_out_of_state": 1,
+     "broker": 0,
+     "rule506c": 0
+    },
+    "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1961262&type=D"
+   },
+   {
+    "filed": "20261204",
+    "cik": "2055215",
+    "name": "Cura Inc.",
+    "city": "CAMPBELL",
+    "state": "CA",
+    "industry": "Other Technology",
+    "amount": 500000.0,
+    "first_raise": false,
+    "quality_pct": 0.188,
+    "p_growth20": 0.0118,
+    "p_exit": 0.0189,
+    "cheap_half": true,
+    "rule_pick": false,
+    "signals": {
+     "vc_director": 0,
+     "serial_exec": 1,
+     "exec_prior_scaleup": 0,
+     "board_pro": 0,
+     "hub": 1,
+     "de_out_of_state": 1,
+     "broker": 0,
+     "rule506c": 0
+    },
+    "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2055215&type=D"
    },
    {
     "filed": "20261203",
