@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-05T11:53:05.753919+00:00",
+ "generated": "2026-12-08T11:34:54.858740+00:00",
  "assumptions": {
   "floor": 2000000.0,
   "ipo_value": 500000000.0,
@@ -4304,29 +4304,29 @@
   "note": "HOLDOUT ALREADY SPENT - this is the cached single-touch result, not a re-run."
  },
  "live": {
-  "generated": "2026-12-05T11:51:24.195887+00:00",
+  "generated": "2026-12-08T11:34:35.752634+00:00",
   "model": "round-4 Form D model",
   "days": [
+   "2026-12-07",
    "2026-12-04",
    "2026-12-03",
    "2026-12-02",
-   "2026-12-01",
-   "2026-11-30"
+   "2026-12-01"
   ],
-  "filings_seen": 903,
-  "scored": 49,
+  "filings_seen": 769,
+  "scored": 44,
   "rule_picks": 6,
   "dropped": {
-   "fund_like": 527,
+   "fund_like": 453,
    "parse_failed": 0,
    "amendment": 0,
-   "not_startup": 308,
-   "size_out_of_range": 19,
-   "not_first_raise": 19
+   "not_startup": 255,
+   "size_out_of_range": 17,
+   "not_first_raise": 17
   },
   "fetch": {
-   "calls": 381,
-   "failed": 0,
+   "calls": 321,
+   "failed": 1,
    "throttled_429": 0
   },
   "rule": "first Form D, raise below $2.0M, quality score in the top half",
@@ -4878,32 +4878,6 @@
     "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2130440&type=D"
    },
    {
-    "filed": "20261130",
-    "cik": "2161214",
-    "name": "Great Many, Inc.",
-    "city": "NEW YORK",
-    "state": "NY",
-    "industry": "Other Health Care",
-    "amount": 7799984.0,
-    "first_raise": true,
-    "quality_pct": 0.709,
-    "p_growth20": 0.2264,
-    "p_exit": 0.0458,
-    "cheap_half": false,
-    "rule_pick": false,
-    "signals": {
-     "vc_director": 1,
-     "serial_exec": 1,
-     "exec_prior_scaleup": 0,
-     "board_pro": 1,
-     "hub": 1,
-     "de_out_of_state": 1,
-     "broker": 0,
-     "rule506c": 0
-    },
-    "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2161214&type=D"
-   },
-   {
     "filed": "20261202",
     "cik": "2165995",
     "name": "Critical AI Research, Inc.",
@@ -5216,32 +5190,6 @@
     "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1961262&type=D"
    },
    {
-    "filed": "20261130",
-    "cik": "2124039",
-    "name": "Intelligent Legal Solutions (ILS), Inc.",
-    "city": "DOVER",
-    "state": "DE",
-    "industry": "Other Technology",
-    "amount": 10749993.0,
-    "first_raise": false,
-    "quality_pct": 0.246,
-    "p_growth20": 0.2221,
-    "p_exit": 0.0173,
-    "cheap_half": false,
-    "rule_pick": false,
-    "signals": {
-     "vc_director": 1,
-     "serial_exec": 1,
-     "exec_prior_scaleup": 0,
-     "board_pro": 0,
-     "hub": 0,
-     "de_out_of_state": 0,
-     "broker": 0,
-     "rule506c": 0
-    },
-    "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2124039&type=D"
-   },
-   {
     "filed": "20261202",
     "cik": "2141122",
     "name": "GUDO INC.",
@@ -5476,58 +5424,6 @@
     "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2166996&type=D"
    },
    {
-    "filed": "20261130",
-    "cik": "2165638",
-    "name": "Trimyxs, Inc.",
-    "city": "DOVER",
-    "state": "DE",
-    "industry": "Manufacturing",
-    "amount": 100000.0,
-    "first_raise": true,
-    "quality_pct": 0.123,
-    "p_growth20": 0.0029,
-    "p_exit": 0.0114,
-    "cheap_half": true,
-    "rule_pick": false,
-    "signals": {
-     "vc_director": 0,
-     "serial_exec": 0,
-     "exec_prior_scaleup": 0,
-     "board_pro": 0,
-     "hub": 0,
-     "de_out_of_state": 0,
-     "broker": 0,
-     "rule506c": 0
-    },
-    "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2165638&type=D"
-   },
-   {
-    "filed": "20261130",
-    "cik": "2087718",
-    "name": "Hardshell Inc",
-    "city": "Charlottesville",
-    "state": "VA",
-    "industry": "Other",
-    "amount": 4249998.0,
-    "first_raise": false,
-    "quality_pct": 0.105,
-    "p_growth20": 0.0625,
-    "p_exit": 0.023,
-    "cheap_half": false,
-    "rule_pick": false,
-    "signals": {
-     "vc_director": 0,
-     "serial_exec": 1,
-     "exec_prior_scaleup": 0,
-     "board_pro": 1,
-     "hub": 0,
-     "de_out_of_state": 0,
-     "broker": 0,
-     "rule506c": 0
-    },
-    "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2087718&type=D"
-   },
-   {
     "filed": "20261201",
     "cik": "2039044",
     "name": "Pinpoint Analytics Inc.",
@@ -5552,32 +5448,6 @@
      "rule506c": 0
     },
     "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2039044&type=D"
-   },
-   {
-    "filed": "20261130",
-    "cik": "2167394",
-    "name": "Lawvek AI, Inc.",
-    "city": "DOVER",
-    "state": "DE",
-    "industry": "Other Technology",
-    "amount": 309999.0,
-    "first_raise": true,
-    "quality_pct": 0.049,
-    "p_growth20": 0.012,
-    "p_exit": 0.008,
-    "cheap_half": true,
-    "rule_pick": false,
-    "signals": {
-     "vc_director": 0,
-     "serial_exec": 0,
-     "exec_prior_scaleup": 0,
-     "board_pro": 0,
-     "hub": 0,
-     "de_out_of_state": 0,
-     "broker": 0,
-     "rule506c": 0
-    },
-    "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2167394&type=D"
    },
    {
     "filed": "20261201",
