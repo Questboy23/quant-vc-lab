@@ -1,83 +1,31 @@
 {
- "generated": "2026-12-08T11:34:35.752634+00:00",
+ "generated": "2026-12-09T11:32:08.178264+00:00",
  "model": "round-4 Form D model",
  "days": [
+  "2026-12-08",
   "2026-12-07",
   "2026-12-04",
   "2026-12-03",
-  "2026-12-02",
-  "2026-12-01"
+  "2026-12-02"
  ],
- "filings_seen": 769,
- "scored": 44,
- "rule_picks": 6,
+ "filings_seen": 555,
+ "scored": 29,
+ "rule_picks": 3,
  "dropped": {
-  "fund_like": 453,
+  "fund_like": 319,
   "parse_failed": 0,
   "amendment": 0,
-  "not_startup": 255,
-  "size_out_of_range": 17,
-  "not_first_raise": 17
+  "not_startup": 196,
+  "size_out_of_range": 11,
+  "not_first_raise": 9
  },
  "fetch": {
-  "calls": 321,
-  "failed": 1,
+  "calls": 241,
+  "failed": 2,
   "throttled_429": 0
  },
  "rule": "first Form D, raise below $2.0M, quality score in the top half",
  "rows": [
-  {
-   "filed": "20261201",
-   "cik": "2166467",
-   "name": "BRILL Neurotech, Inc.",
-   "city": "ARLINGTON HEIGHTS",
-   "state": "IL",
-   "industry": "Biotechnology",
-   "amount": 1750000.0,
-   "first_raise": true,
-   "quality_pct": 0.94,
-   "p_growth20": 0.1088,
-   "p_exit": 0.0504,
-   "cheap_half": true,
-   "rule_pick": true,
-   "signals": {
-    "vc_director": 0,
-    "serial_exec": 1,
-    "exec_prior_scaleup": 0,
-    "board_pro": 0,
-    "hub": 0,
-    "de_out_of_state": 1,
-    "broker": 0,
-    "rule506c": 0
-   },
-   "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2166467&type=D"
-  },
-  {
-   "filed": "20261201",
-   "cik": "2167622",
-   "name": "Clema Inc.",
-   "city": "SAN FRANCISCO",
-   "state": "CA",
-   "industry": "Other",
-   "amount": 1714000.0,
-   "first_raise": true,
-   "quality_pct": 0.905,
-   "p_growth20": 0.0852,
-   "p_exit": 0.0501,
-   "cheap_half": true,
-   "rule_pick": true,
-   "signals": {
-    "vc_director": 0,
-    "serial_exec": 0,
-    "exec_prior_scaleup": 0,
-    "board_pro": 0,
-    "hub": 1,
-    "de_out_of_state": 1,
-    "broker": 0,
-    "rule506c": 0
-   },
-   "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2167622&type=D"
-  },
   {
    "filed": "20261203",
    "cik": "2167266",
@@ -103,32 +51,6 @@
     "rule506c": 0
    },
    "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2167266&type=D"
-  },
-  {
-   "filed": "20261201",
-   "cik": "2165307",
-   "name": "Intrafield Inc.",
-   "city": "OJAI",
-   "state": "CA",
-   "industry": "Other Technology",
-   "amount": 1000000.0,
-   "first_raise": true,
-   "quality_pct": 0.648,
-   "p_growth20": 0.0491,
-   "p_exit": 0.0391,
-   "cheap_half": true,
-   "rule_pick": true,
-   "signals": {
-    "vc_director": 0,
-    "serial_exec": 0,
-    "exec_prior_scaleup": 0,
-    "board_pro": 1,
-    "hub": 0,
-    "de_out_of_state": 1,
-    "broker": 0,
-    "rule506c": 0
-   },
-   "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2165307&type=D"
   },
   {
    "filed": "20261202",
@@ -181,84 +103,6 @@
     "rule506c": 0
    },
    "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2020104&type=D"
-  },
-  {
-   "filed": "20261201",
-   "cik": "2167433",
-   "name": "MiramBio, Inc.",
-   "city": "WATERTOWN",
-   "state": "MA",
-   "industry": "Biotechnology",
-   "amount": 2800000.0,
-   "first_raise": true,
-   "quality_pct": 0.999,
-   "p_growth20": 0.3227,
-   "p_exit": 0.2132,
-   "cheap_half": false,
-   "rule_pick": false,
-   "signals": {
-    "vc_director": 1,
-    "serial_exec": 1,
-    "exec_prior_scaleup": 1,
-    "board_pro": 1,
-    "hub": 1,
-    "de_out_of_state": 1,
-    "broker": 0,
-    "rule506c": 0
-   },
-   "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2167433&type=D"
-  },
-  {
-   "filed": "20261201",
-   "cik": "2167426",
-   "name": "BellatrixBio, Inc.",
-   "city": "WATERTOWN",
-   "state": "MA",
-   "industry": "Biotechnology",
-   "amount": 12450000.0,
-   "first_raise": true,
-   "quality_pct": 0.996,
-   "p_growth20": 0.5986,
-   "p_exit": 0.26,
-   "cheap_half": false,
-   "rule_pick": false,
-   "signals": {
-    "vc_director": 1,
-    "serial_exec": 1,
-    "exec_prior_scaleup": 1,
-    "board_pro": 1,
-    "hub": 1,
-    "de_out_of_state": 1,
-    "broker": 0,
-    "rule506c": 0
-   },
-   "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2167426&type=D"
-  },
-  {
-   "filed": "20261201",
-   "cik": "1955319",
-   "name": "Nexo Therapeutics, Inc.",
-   "city": "Watertown",
-   "state": "MA",
-   "industry": "Biotechnology",
-   "amount": 7800000.0,
-   "first_raise": false,
-   "quality_pct": 0.996,
-   "p_growth20": 0.4309,
-   "p_exit": 0.2074,
-   "cheap_half": false,
-   "rule_pick": false,
-   "signals": {
-    "vc_director": 1,
-    "serial_exec": 1,
-    "exec_prior_scaleup": 1,
-    "board_pro": 1,
-    "hub": 1,
-    "de_out_of_state": 1,
-    "broker": 0,
-    "rule506c": 0
-   },
-   "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1955319&type=D"
   },
   {
    "filed": "20261203",
@@ -339,58 +183,6 @@
    "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1958777&type=D"
   },
   {
-   "filed": "20261201",
-   "cik": "2015593",
-   "name": "BioDynamik, Inc.",
-   "city": "LAKE FOREST",
-   "state": "CA",
-   "industry": "Biotechnology",
-   "amount": 3500000.0,
-   "first_raise": false,
-   "quality_pct": 0.947,
-   "p_growth20": 0.1625,
-   "p_exit": 0.0637,
-   "cheap_half": false,
-   "rule_pick": false,
-   "signals": {
-    "vc_director": 0,
-    "serial_exec": 1,
-    "exec_prior_scaleup": 0,
-    "board_pro": 0,
-    "hub": 0,
-    "de_out_of_state": 1,
-    "broker": 0,
-    "rule506c": 0
-   },
-   "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2015593&type=D"
-  },
-  {
-   "filed": "20261201",
-   "cik": "2116458",
-   "name": "Aevius Labs, Inc.",
-   "city": "BOSTON",
-   "state": "MA",
-   "industry": "Other Technology",
-   "amount": 19999996.0,
-   "first_raise": false,
-   "quality_pct": 0.946,
-   "p_growth20": 0.4862,
-   "p_exit": 0.1274,
-   "cheap_half": false,
-   "rule_pick": false,
-   "signals": {
-    "vc_director": 0,
-    "serial_exec": 1,
-    "exec_prior_scaleup": 1,
-    "board_pro": 1,
-    "hub": 1,
-    "de_out_of_state": 1,
-    "broker": 0,
-    "rule506c": 0
-   },
-   "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2116458&type=D"
-  },
-  {
    "filed": "20261203",
    "cik": "2095903",
    "name": "AiStrike, Inc.",
@@ -469,58 +261,6 @@
    "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2167671&type=D"
   },
   {
-   "filed": "20261201",
-   "cik": "2113647",
-   "name": "One Dosh Inc.",
-   "city": "NEW YORK",
-   "state": "NY",
-   "industry": "Other Technology",
-   "amount": 6654210.0,
-   "first_raise": false,
-   "quality_pct": 0.776,
-   "p_growth20": 0.1462,
-   "p_exit": 0.0573,
-   "cheap_half": false,
-   "rule_pick": false,
-   "signals": {
-    "vc_director": 0,
-    "serial_exec": 1,
-    "exec_prior_scaleup": 0,
-    "board_pro": 0,
-    "hub": 1,
-    "de_out_of_state": 1,
-    "broker": 0,
-    "rule506c": 0
-   },
-   "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2113647&type=D"
-  },
-  {
-   "filed": "20261201",
-   "cik": "2167178",
-   "name": "Animas Corporation/DE",
-   "city": "HILLSBORO",
-   "state": "NM",
-   "industry": "Other",
-   "amount": 2400000.0,
-   "first_raise": true,
-   "quality_pct": 0.758,
-   "p_growth20": 0.1246,
-   "p_exit": 0.0295,
-   "cheap_half": false,
-   "rule_pick": false,
-   "signals": {
-    "vc_director": 1,
-    "serial_exec": 1,
-    "exec_prior_scaleup": 1,
-    "board_pro": 1,
-    "hub": 0,
-    "de_out_of_state": 1,
-    "broker": 0,
-    "rule506c": 0
-   },
-   "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2167178&type=D"
-  },
-  {
    "filed": "20261204",
    "cik": "2168588",
    "name": "PacePoint Medical Inc.",
@@ -545,32 +285,6 @@
     "rule506c": 0
    },
    "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2168588&type=D"
-  },
-  {
-   "filed": "20261201",
-   "cik": "2130440",
-   "name": "Swarm Defense Technologies, Inc.",
-   "city": "AUBURN HILLS",
-   "state": "MI",
-   "industry": "Other Technology",
-   "amount": 9000000.0,
-   "first_raise": false,
-   "quality_pct": 0.713,
-   "p_growth20": 0.2348,
-   "p_exit": 0.0353,
-   "cheap_half": false,
-   "rule_pick": false,
-   "signals": {
-    "vc_director": 0,
-    "serial_exec": 1,
-    "exec_prior_scaleup": 0,
-    "board_pro": 0,
-    "hub": 0,
-    "de_out_of_state": 1,
-    "broker": 0,
-    "rule506c": 0
-   },
-   "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2130440&type=D"
   },
   {
    "filed": "20261202",
@@ -703,32 +417,6 @@
    "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2167384&type=D"
   },
   {
-   "filed": "20261201",
-   "cik": "1983869",
-   "name": "Seek Laboratories, Inc.",
-   "city": "SALT LAKE CITY",
-   "state": "UT",
-   "industry": "Other Technology",
-   "amount": 500000.0,
-   "first_raise": false,
-   "quality_pct": 0.597,
-   "p_growth20": 0.0349,
-   "p_exit": 0.0256,
-   "cheap_half": true,
-   "rule_pick": false,
-   "signals": {
-    "vc_director": 1,
-    "serial_exec": 1,
-    "exec_prior_scaleup": 0,
-    "board_pro": 1,
-    "hub": 0,
-    "de_out_of_state": 1,
-    "broker": 0,
-    "rule506c": 0
-   },
-   "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1983869&type=D"
-  },
-  {
    "filed": "20261203",
    "cik": "2137638",
    "name": "Rubisc, Inc.",
@@ -831,32 +519,6 @@
     "rule506c": 0
    },
    "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1961262&type=D"
-  },
-  {
-   "filed": "20261201",
-   "cik": "2070435",
-   "name": "Talk Dog, Inc.",
-   "city": "LITTLE FALLS",
-   "state": "NJ",
-   "industry": "Other Technology",
-   "amount": 700000.0,
-   "first_raise": false,
-   "quality_pct": 0.41,
-   "p_growth20": 0.0247,
-   "p_exit": 0.0236,
-   "cheap_half": true,
-   "rule_pick": false,
-   "signals": {
-    "vc_director": 0,
-    "serial_exec": 1,
-    "exec_prior_scaleup": 0,
-    "board_pro": 0,
-    "hub": 0,
-    "de_out_of_state": 1,
-    "broker": 0,
-    "rule506c": 0
-   },
-   "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2070435&type=D"
   },
   {
    "filed": "20261204",
@@ -1117,58 +779,6 @@
     "rule506c": 0
    },
    "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2166996&type=D"
-  },
-  {
-   "filed": "20261201",
-   "cik": "2039044",
-   "name": "Pinpoint Analytics Inc.",
-   "city": "MANALAPAN",
-   "state": "NJ",
-   "industry": "Other Technology",
-   "amount": 1050000.0,
-   "first_raise": false,
-   "quality_pct": 0.06,
-   "p_growth20": 0.0228,
-   "p_exit": 0.0158,
-   "cheap_half": true,
-   "rule_pick": false,
-   "signals": {
-    "vc_director": 1,
-    "serial_exec": 1,
-    "exec_prior_scaleup": 1,
-    "board_pro": 1,
-    "hub": 0,
-    "de_out_of_state": 1,
-    "broker": 0,
-    "rule506c": 0
-   },
-   "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2039044&type=D"
-  },
-  {
-   "filed": "20261201",
-   "cik": "2167135",
-   "name": "BLACKSTAR BRANDS GROUP INC.",
-   "city": "LOS ANGELES",
-   "state": "CA",
-   "industry": "Other",
-   "amount": 2500000.0,
-   "first_raise": true,
-   "quality_pct": 0.026,
-   "p_growth20": 0.029,
-   "p_exit": 0.0133,
-   "cheap_half": false,
-   "rule_pick": false,
-   "signals": {
-    "vc_director": 0,
-    "serial_exec": 0,
-    "exec_prior_scaleup": 0,
-    "board_pro": 0,
-    "hub": 0,
-    "de_out_of_state": 0,
-    "broker": 0,
-    "rule506c": 0
-   },
-   "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2167135&type=D"
   }
  ]
 }
