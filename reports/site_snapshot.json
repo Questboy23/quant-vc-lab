@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09T11:32:19.235484+00:00",
+ "generated": "2026-12-10T11:31:58.480011+00:00",
  "assumptions": {
   "floor": 2000000.0,
   "ipo_value": 500000000.0,
@@ -4304,29 +4304,29 @@
   "note": "HOLDOUT ALREADY SPENT - this is the cached single-touch result, not a re-run."
  },
  "live": {
-  "generated": "2026-12-09T11:32:08.178264+00:00",
+  "generated": "2026-12-10T11:31:47.872707+00:00",
   "model": "round-4 Form D model",
   "days": [
+   "2026-12-09",
    "2026-12-08",
    "2026-12-07",
    "2026-12-04",
-   "2026-12-03",
-   "2026-12-02"
+   "2026-12-03"
   ],
-  "filings_seen": 555,
-  "scored": 29,
-  "rule_picks": 3,
+  "filings_seen": 358,
+  "scored": 21,
+  "rule_picks": 2,
   "dropped": {
-   "fund_like": 319,
+   "fund_like": 194,
    "parse_failed": 0,
    "amendment": 0,
-   "not_startup": 196,
-   "size_out_of_range": 11,
+   "not_startup": 136,
+   "size_out_of_range": 7,
    "not_first_raise": 9
   },
   "fetch": {
-   "calls": 241,
-   "failed": 2,
+   "calls": 169,
+   "failed": 3,
    "throttled_429": 0
   },
   "rule": "first Form D, raise below $2.0M, quality score in the top half",
@@ -4356,32 +4356,6 @@
      "rule506c": 0
     },
     "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2167266&type=D"
-   },
-   {
-    "filed": "20261202",
-    "cik": "2161171",
-    "name": "SpartanX Technologies, Inc.",
-    "city": "BOSTON",
-    "state": "MA",
-    "industry": "Other Technology",
-    "amount": 999999.0,
-    "first_raise": true,
-    "quality_pct": 0.506,
-    "p_growth20": 0.0507,
-    "p_exit": 0.026,
-    "cheap_half": true,
-    "rule_pick": true,
-    "signals": {
-     "vc_director": 0,
-     "serial_exec": 0,
-     "exec_prior_scaleup": 0,
-     "board_pro": 0,
-     "hub": 1,
-     "de_out_of_state": 1,
-     "broker": 0,
-     "rule506c": 0
-    },
-    "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2161171&type=D"
    },
    {
     "filed": "20261204",
@@ -4514,32 +4488,6 @@
     "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2095903&type=D"
    },
    {
-    "filed": "20261202",
-    "cik": "2167839",
-    "name": "EraDrive, Inc.",
-    "city": "PALO ALTO",
-    "state": "CA",
-    "industry": "Other Technology",
-    "amount": 19016302.0,
-    "first_raise": true,
-    "quality_pct": 0.842,
-    "p_growth20": 0.3218,
-    "p_exit": 0.0782,
-    "cheap_half": false,
-    "rule_pick": false,
-    "signals": {
-     "vc_director": 0,
-     "serial_exec": 0,
-     "exec_prior_scaleup": 0,
-     "board_pro": 0,
-     "hub": 1,
-     "de_out_of_state": 1,
-     "broker": 0,
-     "rule506c": 0
-    },
-    "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2167839&type=D"
-   },
-   {
     "filed": "20261204",
     "cik": "2167671",
     "name": "Recast Systems Inc.",
@@ -4592,58 +4540,6 @@
     "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2168588&type=D"
    },
    {
-    "filed": "20261202",
-    "cik": "2165995",
-    "name": "Critical AI Research, Inc.",
-    "city": "LEESBURG",
-    "state": "IN",
-    "industry": "Other Technology",
-    "amount": 12040478.0,
-    "first_raise": true,
-    "quality_pct": 0.697,
-    "p_growth20": 0.3792,
-    "p_exit": 0.0396,
-    "cheap_half": false,
-    "rule_pick": false,
-    "signals": {
-     "vc_director": 0,
-     "serial_exec": 1,
-     "exec_prior_scaleup": 1,
-     "board_pro": 1,
-     "hub": 0,
-     "de_out_of_state": 1,
-     "broker": 0,
-     "rule506c": 0
-    },
-    "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2165995&type=D"
-   },
-   {
-    "filed": "20261202",
-    "cik": "2092692",
-    "name": "Upstage AI, Inc.",
-    "city": "BURLINGAME",
-    "state": "CA",
-    "industry": "Other Technology",
-    "amount": 2500000.0,
-    "first_raise": true,
-    "quality_pct": 0.652,
-    "p_growth20": 0.1138,
-    "p_exit": 0.0276,
-    "cheap_half": false,
-    "rule_pick": false,
-    "signals": {
-     "vc_director": 0,
-     "serial_exec": 0,
-     "exec_prior_scaleup": 0,
-     "board_pro": 0,
-     "hub": 1,
-     "de_out_of_state": 1,
-     "broker": 0,
-     "rule506c": 0
-    },
-    "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2092692&type=D"
-   },
-   {
     "filed": "20261204",
     "cik": "2167799",
     "name": "Regime Labs Inc.",
@@ -4668,32 +4564,6 @@
      "rule506c": 0
     },
     "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2167799&type=D"
-   },
-   {
-    "filed": "20261202",
-    "cik": "2167894",
-    "name": "Bath City Holding Co",
-    "city": "PACIFIC PALISADES",
-    "state": "CA",
-    "industry": "Other",
-    "amount": 4249982.0,
-    "first_raise": true,
-    "quality_pct": 0.62,
-    "p_growth20": 0.1092,
-    "p_exit": 0.0385,
-    "cheap_half": false,
-    "rule_pick": false,
-    "signals": {
-     "vc_director": 0,
-     "serial_exec": 1,
-     "exec_prior_scaleup": 1,
-     "board_pro": 0,
-     "hub": 0,
-     "de_out_of_state": 1,
-     "broker": 0,
-     "rule506c": 0
-    },
-    "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2167894&type=D"
    },
    {
     "filed": "20261204",
@@ -4748,58 +4618,6 @@
     "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2137638&type=D"
    },
    {
-    "filed": "20261202",
-    "cik": "2168047",
-    "name": "Flintspark Therapeutics, Inc.",
-    "city": "SAN DIEGO",
-    "state": "CA",
-    "industry": "Other Health Care",
-    "amount": 15000000.0,
-    "first_raise": true,
-    "quality_pct": 0.46,
-    "p_growth20": 0.3223,
-    "p_exit": 0.0274,
-    "cheap_half": false,
-    "rule_pick": false,
-    "signals": {
-     "vc_director": 0,
-     "serial_exec": 1,
-     "exec_prior_scaleup": 1,
-     "board_pro": 0,
-     "hub": 0,
-     "de_out_of_state": 1,
-     "broker": 0,
-     "rule506c": 0
-    },
-    "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2168047&type=D"
-   },
-   {
-    "filed": "20261202",
-    "cik": "2146609",
-    "name": "Stable Ventures, Inc.",
-    "city": "NEW YORK",
-    "state": "NY",
-    "industry": "Other",
-    "amount": 140001.0,
-    "first_raise": true,
-    "quality_pct": 0.454,
-    "p_growth20": 0.0157,
-    "p_exit": 0.0222,
-    "cheap_half": true,
-    "rule_pick": false,
-    "signals": {
-     "vc_director": 0,
-     "serial_exec": 1,
-     "exec_prior_scaleup": 0,
-     "board_pro": 0,
-     "hub": 1,
-     "de_out_of_state": 1,
-     "broker": 0,
-     "rule506c": 0
-    },
-    "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2146609&type=D"
-   },
-   {
     "filed": "20261204",
     "cik": "1961262",
     "name": "Piezo Therapeutics, Inc.",
@@ -4850,32 +4668,6 @@
      "rule506c": 0
     },
     "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1961262&type=D"
-   },
-   {
-    "filed": "20261202",
-    "cik": "2141122",
-    "name": "GUDO INC.",
-    "city": "Birmingham",
-    "state": "AL",
-    "industry": "Other Technology",
-    "amount": 100000.0,
-    "first_raise": true,
-    "quality_pct": 0.238,
-    "p_growth20": 0.0059,
-    "p_exit": 0.0152,
-    "cheap_half": true,
-    "rule_pick": false,
-    "signals": {
-     "vc_director": 0,
-     "serial_exec": 1,
-     "exec_prior_scaleup": 0,
-     "board_pro": 0,
-     "hub": 0,
-     "de_out_of_state": 1,
-     "broker": 0,
-     "rule506c": 0
-    },
-    "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2141122&type=D"
    },
    {
     "filed": "20261203",
