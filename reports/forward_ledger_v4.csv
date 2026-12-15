@@ -439,3 +439,45 @@ filed,cik,name,state,industry,amount,first_raise,quality_pct,p_growth20,p_exit,r
 20261204,2168634,Plexera Networks  Inc,TX,Telecommunications,150000.0,True,0.204,0.0092,0.0143,False,2026-12-05
 20261204,1961262,Piezo Therapeutics  Inc.,GA,Other Health Care,100000.0,False,0.202,0.0085,0.0093,False,2026-12-05
 20261204,2055215,Cura Inc.,CA,Other Technology,500000.0,False,0.188,0.0118,0.0189,False,2026-12-05
+20261211,2167774,SOULIX,CA,Other Technology,1400000.0,True,0.783,0.0542,0.0431,True,2026-12-15
+20261208,2020104,BANIQL CORP.,CA,Manufacturing,1250000.0,True,0.779,0.0497,0.0421,True,2026-12-15
+20261208,2168863,Ossura Medical Device Co.,PA,Biotechnology,500000.0,True,0.591,0.0351,0.0277,True,2026-12-15
+20261208,1964095,Firestorm Labs  Inc.,CA,Other Technology,8132150.0,False,0.935,0.2097,0.0661,False,2026-12-15
+20261209,2108121,Ionetix Corp / DE /,MI,Pharmaceuticals,700000.0,False,0.921,0.0401,0.0879,False,2026-12-15
+20261208,1973111,Freckle.io  Inc.,CA,Other Technology,2473400.0,False,0.876,0.098,0.0452,False,2026-12-15
+20261209,2167592,Vound AI Inc.,CA,Other Technology,15203433.0,True,0.817,0.4062,0.0533,False,2026-12-15
+20261214,2168584,Sportiv  Inc.,NY,Other,4719998.0,True,0.807,0.152,0.0664,False,2026-12-15
+20261211,2169814,Stemonds Inc.,CA,Other Technology,7300000.0,True,0.755,0.1956,0.0463,False,2026-12-15
+20261211,2033264,Vertical Data Inc.,NV,Other,4240920.0,False,0.748,0.0712,0.0608,False,2026-12-15
+20261210,2166668,Project1303  Inc.,CO,Other Technology,3141000.0,True,0.734,0.1212,0.0381,False,2026-12-15
+20261209,2168397,Balosmark  Inc.,MI,Other Health Care,2855000.0,True,0.722,0.1313,0.0425,False,2026-12-15
+20261214,2169698,Archimedes Vascular  Inc.,CA,Other Health Care,9399995.0,True,0.72,0.2145,0.0479,False,2026-12-15
+20261209,2168775,Nameplate Inc.,CA,Manufacturing,7265000.0,True,0.685,0.1561,0.042,False,2026-12-15
+20261210,2011857,Caladan Bio Inc.,NY,Other Technology,11974913.0,False,0.669,0.2107,0.0599,False,2026-12-15
+20261209,2167449,Dream Lab AI  Inc.,VA,Other Technology,19595339.0,True,0.668,0.3717,0.0486,False,2026-12-15
+20261208,2078892,Andel Co-op  Inc.,NY,Other,560000.0,False,0.614,0.0338,0.0293,False,2026-12-15
+20261208,2169009,Velatur Inc.,VA,Other Technology,12000000.0,True,0.486,0.1712,0.0387,False,2026-12-15
+20261214,2048462,GRIPP  Inc.,WI,Other Technology,293000.0,False,0.365,0.0127,0.0209,False,2026-12-15
+20261208,2168371,Constructured  Inc.,CO,Other Technology,2350000.0,True,0.343,0.0683,0.0277,False,2026-12-15
+20261210,1995178,Opine Market  Inc.,NC,Other Technology,3000000.0,False,0.325,0.075,0.0249,False,2026-12-15
+20261214,2168396,Alita Technologies  Inc.,SC,Other Technology,2520619.0,True,0.323,0.0657,0.0293,False,2026-12-15
+20261210,2168494,GNP Corp. /DE/,CA,Other,165000.0,True,0.315,0.0115,0.0186,False,2026-12-15
+20261208,2168650,ThoughtLead Technologies Inc.,WA,Other Technology,525000.0,True,0.312,0.0266,0.0155,False,2026-12-15
+20261209,2169083,Dotly  Inc.,MN,Other Technology,499997.0,True,0.304,0.0201,0.023,False,2026-12-15
+20261208,2169048,SemGrav Inc.,TX,Other Technology,300000.0,True,0.301,0.0142,0.0175,False,2026-12-15
+20261211,2169935,Talos Dataworks  Inc.,UT,Other Technology,101000.0,True,0.252,0.0072,0.0143,False,2026-12-15
+20261208,2163750,Stealth Critical Metals Inc,TX,Other,1200000.0,True,0.231,0.0417,0.0216,False,2026-12-15
+20261209,2098855,Otonomi  Inc.,NY,Other,4999996.0,True,0.207,0.0727,0.0318,False,2026-12-15
+20261209,2169222,Cimpleit Technologies Inc.,TX,Other Technology,300000.0,True,0.2,0.0151,0.0139,False,2026-12-15
+20261208,2168866,True North 450  Inc.,PA,Other Technology,350000.0,True,0.193,0.0135,0.0158,False,2026-12-15
+20261208,2168898,Vinetic  Inc.,OH,Other Technology,900000.0,True,0.158,0.0251,0.0189,False,2026-12-15
+20261209,2109289,Iris Market  Inc.,CA,Other,150000.0,True,0.137,0.0035,0.0097,False,2026-12-15
+20261211,2161799,Fullbor Software Inc.,NJ,Other Technology,150000.0,True,0.12,0.0054,0.0109,False,2026-12-15
+20261209,2169412,JONAIncorporated,IN,Other,150000.0,True,0.114,0.0043,0.0083,False,2026-12-15
+20261210,2130106,Undeniable Health AI Inc.,NY,Other Technology,750000.0,False,0.109,0.0347,0.01,False,2026-12-15
+20261209,2166416,Reputable Labs  Inc.,DE,Other Health Care,1756861.0,True,0.09,0.042,0.0178,False,2026-12-15
+20261209,2130882,Attendance Point  Inc.,SC,Other,520000.0,True,0.071,0.0121,0.0143,False,2026-12-15
+20261210,2169542,Atropos composites  Inc,MO,Manufacturing,578000.0,True,0.024,0.0086,0.0109,False,2026-12-15
+20261214,2161617,EarlySignal Diagnostics  Inc.,CA,Other Health Care,1500000.0,True,0.02,0.0258,0.0084,False,2026-12-15
+20261208,2058020,Robotic Actuators Co,DE,Other Technology,636000.0,False,0.011,0.0071,0.0092,False,2026-12-15
+20261214,2017801,Surf Lakes Global  Inc.,DE,Other Technology,1000000.0,False,0.005,0.0114,0.009,False,2026-12-15
