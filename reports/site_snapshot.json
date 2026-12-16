@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-15T11:32:30.120287+00:00",
+ "generated": "2026-12-16T11:34:22.846396+00:00",
  "assumptions": {
   "floor": 2000000.0,
   "ipo_value": 500000000.0,
@@ -4304,28 +4304,28 @@
   "note": "HOLDOUT ALREADY SPENT - this is the cached single-touch result, not a re-run."
  },
  "live": {
-  "generated": "2026-12-15T11:32:27.862730+00:00",
+  "generated": "2026-12-16T11:34:15.100013+00:00",
   "model": "round-4 Form D model",
   "days": [
+   "2026-12-15",
    "2026-12-14",
    "2026-12-11",
    "2026-12-10",
-   "2026-12-09",
-   "2026-12-08"
+   "2026-12-09"
   ],
-  "filings_seen": 903,
-  "scored": 42,
-  "rule_picks": 3,
+  "filings_seen": 908,
+  "scored": 37,
+  "rule_picks": 1,
   "dropped": {
-   "fund_like": 569,
+   "fund_like": 560,
    "parse_failed": 0,
    "amendment": 0,
-   "not_startup": 280,
-   "size_out_of_range": 12,
-   "not_first_raise": 11
+   "not_startup": 298,
+   "size_out_of_range": 13,
+   "not_first_raise": 8
   },
   "fetch": {
-   "calls": 339,
+   "calls": 353,
    "failed": 0,
    "throttled_429": 0
   },
@@ -4358,84 +4358,6 @@
     "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2167774&type=D"
    },
    {
-    "filed": "20261208",
-    "cik": "2020104",
-    "name": "BANIQL CORP.",
-    "city": "San Jose",
-    "state": "CA",
-    "industry": "Manufacturing",
-    "amount": 1250000.0,
-    "first_raise": true,
-    "quality_pct": 0.779,
-    "p_growth20": 0.0497,
-    "p_exit": 0.0421,
-    "cheap_half": true,
-    "rule_pick": true,
-    "signals": {
-     "vc_director": 0,
-     "serial_exec": 0,
-     "exec_prior_scaleup": 0,
-     "board_pro": 0,
-     "hub": 1,
-     "de_out_of_state": 1,
-     "broker": 0,
-     "rule506c": 0
-    },
-    "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2020104&type=D"
-   },
-   {
-    "filed": "20261208",
-    "cik": "2168863",
-    "name": "Ossura Medical Device Co.",
-    "city": "PHILADELPHIA",
-    "state": "PA",
-    "industry": "Biotechnology",
-    "amount": 500000.0,
-    "first_raise": true,
-    "quality_pct": 0.591,
-    "p_growth20": 0.0351,
-    "p_exit": 0.0277,
-    "cheap_half": true,
-    "rule_pick": true,
-    "signals": {
-     "vc_director": 0,
-     "serial_exec": 0,
-     "exec_prior_scaleup": 0,
-     "board_pro": 0,
-     "hub": 0,
-     "de_out_of_state": 1,
-     "broker": 0,
-     "rule506c": 0
-    },
-    "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2168863&type=D"
-   },
-   {
-    "filed": "20261208",
-    "cik": "1964095",
-    "name": "Firestorm Labs, Inc.",
-    "city": "San Diego",
-    "state": "CA",
-    "industry": "Other Technology",
-    "amount": 8132150.0,
-    "first_raise": false,
-    "quality_pct": 0.935,
-    "p_growth20": 0.2097,
-    "p_exit": 0.0661,
-    "cheap_half": false,
-    "rule_pick": false,
-    "signals": {
-     "vc_director": 1,
-     "serial_exec": 1,
-     "exec_prior_scaleup": 1,
-     "board_pro": 1,
-     "hub": 0,
-     "de_out_of_state": 1,
-     "broker": 0,
-     "rule506c": 0
-    },
-    "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1964095&type=D"
-   },
-   {
     "filed": "20261209",
     "cik": "2108121",
     "name": "Ionetix Corp / DE /",
@@ -4460,32 +4382,6 @@
      "rule506c": 0
     },
     "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2108121&type=D"
-   },
-   {
-    "filed": "20261208",
-    "cik": "1973111",
-    "name": "Freckle.io, Inc.",
-    "city": "SAN FRANCISCO",
-    "state": "CA",
-    "industry": "Other Technology",
-    "amount": 2473400.0,
-    "first_raise": false,
-    "quality_pct": 0.876,
-    "p_growth20": 0.098,
-    "p_exit": 0.0452,
-    "cheap_half": false,
-    "rule_pick": false,
-    "signals": {
-     "vc_director": 0,
-     "serial_exec": 1,
-     "exec_prior_scaleup": 0,
-     "board_pro": 0,
-     "hub": 1,
-     "de_out_of_state": 1,
-     "broker": 0,
-     "rule506c": 0
-    },
-    "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1973111&type=D"
    },
    {
     "filed": "20261209",
@@ -4748,48 +4644,22 @@
     "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2167449&type=D"
    },
    {
-    "filed": "20261208",
-    "cik": "2078892",
-    "name": "Andel Co-op, Inc.",
-    "city": "NEW YORK",
-    "state": "NY",
+    "filed": "20261215",
+    "cik": "1683389",
+    "name": "Valid8 Financial, Inc.",
+    "city": "BOULDER",
+    "state": "CO",
     "industry": "Other",
-    "amount": 560000.0,
+    "amount": 875000.0,
     "first_raise": false,
-    "quality_pct": 0.614,
-    "p_growth20": 0.0338,
-    "p_exit": 0.0293,
+    "quality_pct": 0.488,
+    "p_growth20": 0.0423,
+    "p_exit": 0.0259,
     "cheap_half": true,
     "rule_pick": false,
     "signals": {
-     "vc_director": 0,
-     "serial_exec": 1,
-     "exec_prior_scaleup": 0,
-     "board_pro": 0,
-     "hub": 1,
-     "de_out_of_state": 1,
-     "broker": 0,
-     "rule506c": 0
-    },
-    "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2078892&type=D"
-   },
-   {
-    "filed": "20261208",
-    "cik": "2169009",
-    "name": "Velatur Inc.",
-    "city": "Vienna",
-    "state": "VA",
-    "industry": "Other Technology",
-    "amount": 12000000.0,
-    "first_raise": true,
-    "quality_pct": 0.486,
-    "p_growth20": 0.1712,
-    "p_exit": 0.0387,
-    "cheap_half": false,
-    "rule_pick": false,
-    "signals": {
      "vc_director": 1,
-     "serial_exec": 0,
+     "serial_exec": 1,
      "exec_prior_scaleup": 0,
      "board_pro": 1,
      "hub": 0,
@@ -4797,7 +4667,7 @@
      "broker": 0,
      "rule506c": 0
     },
-    "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2169009&type=D"
+    "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1683389&type=D"
    },
    {
     "filed": "20261214",
@@ -4824,32 +4694,6 @@
      "rule506c": 0
     },
     "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2048462&type=D"
-   },
-   {
-    "filed": "20261208",
-    "cik": "2168371",
-    "name": "Constructured, Inc.",
-    "city": "BROOMFIELD",
-    "state": "CO",
-    "industry": "Other Technology",
-    "amount": 2350000.0,
-    "first_raise": true,
-    "quality_pct": 0.343,
-    "p_growth20": 0.0683,
-    "p_exit": 0.0277,
-    "cheap_half": false,
-    "rule_pick": false,
-    "signals": {
-     "vc_director": 0,
-     "serial_exec": 0,
-     "exec_prior_scaleup": 0,
-     "board_pro": 0,
-     "hub": 0,
-     "de_out_of_state": 1,
-     "broker": 0,
-     "rule506c": 0
-    },
-    "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2168371&type=D"
    },
    {
     "filed": "20261210",
@@ -4930,18 +4774,18 @@
     "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2168494&type=D"
    },
    {
-    "filed": "20261208",
-    "cik": "2168650",
-    "name": "ThoughtLead Technologies Inc.",
-    "city": "NEWCASTLE",
-    "state": "WA",
+    "filed": "20261215",
+    "cik": "2149639",
+    "name": "Harbor OpCo, Inc.",
+    "city": "DOVER",
+    "state": "DE",
     "industry": "Other Technology",
-    "amount": 525000.0,
+    "amount": 3377974.0,
     "first_raise": true,
-    "quality_pct": 0.312,
-    "p_growth20": 0.0266,
-    "p_exit": 0.0155,
-    "cheap_half": true,
+    "quality_pct": 0.309,
+    "p_growth20": 0.0686,
+    "p_exit": 0.0309,
+    "cheap_half": false,
     "rule_pick": false,
     "signals": {
      "vc_director": 0,
@@ -4949,11 +4793,11 @@
      "exec_prior_scaleup": 0,
      "board_pro": 0,
      "hub": 0,
-     "de_out_of_state": 1,
+     "de_out_of_state": 0,
      "broker": 0,
      "rule506c": 0
     },
-    "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2168650&type=D"
+    "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2149639&type=D"
    },
    {
     "filed": "20261209",
@@ -4982,17 +4826,17 @@
     "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2169083&type=D"
    },
    {
-    "filed": "20261208",
-    "cik": "2169048",
-    "name": "SemGrav Inc.",
-    "city": "AUSTIN",
-    "state": "TX",
-    "industry": "Other Technology",
-    "amount": 300000.0,
+    "filed": "20261215",
+    "cik": "2168814",
+    "name": "StratX Landfill Covers Corp",
+    "city": "WASHINGTON",
+    "state": "DC",
+    "industry": "Environmental Services",
+    "amount": 252000.0,
     "first_raise": true,
-    "quality_pct": 0.301,
-    "p_growth20": 0.0142,
-    "p_exit": 0.0175,
+    "quality_pct": 0.276,
+    "p_growth20": 0.0165,
+    "p_exit": 0.0143,
     "cheap_half": true,
     "rule_pick": false,
     "signals": {
@@ -5005,7 +4849,33 @@
      "broker": 0,
      "rule506c": 0
     },
-    "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2169048&type=D"
+    "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2168814&type=D"
+   },
+   {
+    "filed": "20261215",
+    "cik": "2170404",
+    "name": "SafeLife Inc.",
+    "city": "MINNEAPOLIS",
+    "state": "MN",
+    "industry": "Other Technology",
+    "amount": 130000.0,
+    "first_raise": true,
+    "quality_pct": 0.265,
+    "p_growth20": 0.0087,
+    "p_exit": 0.0163,
+    "cheap_half": true,
+    "rule_pick": false,
+    "signals": {
+     "vc_director": 0,
+     "serial_exec": 0,
+     "exec_prior_scaleup": 0,
+     "board_pro": 0,
+     "hub": 0,
+     "de_out_of_state": 1,
+     "broker": 0,
+     "rule506c": 0
+    },
+    "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2170404&type=D"
    },
    {
     "filed": "20261211",
@@ -5032,32 +4902,6 @@
      "rule506c": 0
     },
     "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2169935&type=D"
-   },
-   {
-    "filed": "20261208",
-    "cik": "2163750",
-    "name": "Stealth Critical Metals Inc",
-    "city": "HOUSTON",
-    "state": "TX",
-    "industry": "Other",
-    "amount": 1200000.0,
-    "first_raise": true,
-    "quality_pct": 0.231,
-    "p_growth20": 0.0417,
-    "p_exit": 0.0216,
-    "cheap_half": true,
-    "rule_pick": false,
-    "signals": {
-     "vc_director": 1,
-     "serial_exec": 0,
-     "exec_prior_scaleup": 0,
-     "board_pro": 0,
-     "hub": 0,
-     "de_out_of_state": 1,
-     "broker": 0,
-     "rule506c": 0
-    },
-    "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2163750&type=D"
    },
    {
     "filed": "20261209",
@@ -5112,56 +4956,56 @@
     "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2169222&type=D"
    },
    {
-    "filed": "20261208",
-    "cik": "2168866",
-    "name": "True North 450, Inc.",
-    "city": "WEST CHESTER",
-    "state": "PA",
-    "industry": "Other Technology",
-    "amount": 350000.0,
+    "filed": "20261215",
+    "cik": "2165959",
+    "name": "Green Records Technology Inc.",
+    "city": "DOVER",
+    "state": "DE",
+    "industry": "Manufacturing",
+    "amount": 8080000.0,
     "first_raise": true,
-    "quality_pct": 0.193,
-    "p_growth20": 0.0135,
-    "p_exit": 0.0158,
-    "cheap_half": true,
+    "quality_pct": 0.176,
+    "p_growth20": 0.0725,
+    "p_exit": 0.0271,
+    "cheap_half": false,
     "rule_pick": false,
     "signals": {
-     "vc_director": 0,
-     "serial_exec": 0,
+     "vc_director": 1,
+     "serial_exec": 1,
+     "exec_prior_scaleup": 1,
+     "board_pro": 1,
+     "hub": 0,
+     "de_out_of_state": 0,
+     "broker": 0,
+     "rule506c": 0
+    },
+    "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2165959&type=D"
+   },
+   {
+    "filed": "20261215",
+    "cik": "2170027",
+    "name": "Bolton Septic Parent, Inc.",
+    "city": "YPSILANTI",
+    "state": "MI",
+    "industry": "Other",
+    "amount": 2000000.0,
+    "first_raise": true,
+    "quality_pct": 0.149,
+    "p_growth20": 0.0607,
+    "p_exit": 0.0216,
+    "cheap_half": false,
+    "rule_pick": false,
+    "signals": {
+     "vc_director": 1,
+     "serial_exec": 1,
      "exec_prior_scaleup": 0,
-     "board_pro": 0,
+     "board_pro": 1,
      "hub": 0,
      "de_out_of_state": 1,
      "broker": 0,
      "rule506c": 0
     },
-    "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2168866&type=D"
-   },
-   {
-    "filed": "20261208",
-    "cik": "2168898",
-    "name": "Vinetic, Inc.",
-    "city": "ROAMING SHORES",
-    "state": "OH",
-    "industry": "Other Technology",
-    "amount": 900000.0,
-    "first_raise": true,
-    "quality_pct": 0.158,
-    "p_growth20": 0.0251,
-    "p_exit": 0.0189,
-    "cheap_half": true,
-    "rule_pick": false,
-    "signals": {
-     "vc_director": 0,
-     "serial_exec": 0,
-     "exec_prior_scaleup": 0,
-     "board_pro": 0,
-     "hub": 0,
-     "de_out_of_state": 1,
-     "broker": 0,
-     "rule506c": 1
-    },
-    "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2168898&type=D"
+    "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2170027&type=D"
    },
    {
     "filed": "20261209",
@@ -5268,6 +5112,32 @@
     "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2130106&type=D"
    },
    {
+    "filed": "20261215",
+    "cik": "2170043",
+    "name": "Ability.AI Inc.",
+    "city": "NEWARK",
+    "state": "DE",
+    "industry": "Other",
+    "amount": 500000.0,
+    "first_raise": true,
+    "quality_pct": 0.09,
+    "p_growth20": 0.0196,
+    "p_exit": 0.0089,
+    "cheap_half": true,
+    "rule_pick": false,
+    "signals": {
+     "vc_director": 0,
+     "serial_exec": 0,
+     "exec_prior_scaleup": 0,
+     "board_pro": 0,
+     "hub": 0,
+     "de_out_of_state": 0,
+     "broker": 0,
+     "rule506c": 0
+    },
+    "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2170043&type=D"
+   },
+   {
     "filed": "20261209",
     "cik": "2166416",
     "name": "Reputable Labs, Inc.",
@@ -5320,6 +5190,32 @@
     "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2130882&type=D"
    },
    {
+    "filed": "20261215",
+    "cik": "2165165",
+    "name": "Myrians Inc",
+    "city": "SIOUX FALLS",
+    "state": "SD",
+    "industry": "Other",
+    "amount": 300000.0,
+    "first_raise": true,
+    "quality_pct": 0.042,
+    "p_growth20": 0.0053,
+    "p_exit": 0.0104,
+    "cheap_half": true,
+    "rule_pick": false,
+    "signals": {
+     "vc_director": 0,
+     "serial_exec": 0,
+     "exec_prior_scaleup": 0,
+     "board_pro": 0,
+     "hub": 0,
+     "de_out_of_state": 0,
+     "broker": 0,
+     "rule506c": 0
+    },
+    "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2165165&type=D"
+   },
+   {
     "filed": "20261210",
     "cik": "2169542",
     "name": "Atropos composites, Inc",
@@ -5370,32 +5266,6 @@
      "rule506c": 0
     },
     "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2161617&type=D"
-   },
-   {
-    "filed": "20261208",
-    "cik": "2058020",
-    "name": "Robotic Actuators Co",
-    "city": "WILMINGTON",
-    "state": "DE",
-    "industry": "Other Technology",
-    "amount": 636000.0,
-    "first_raise": false,
-    "quality_pct": 0.011,
-    "p_growth20": 0.0071,
-    "p_exit": 0.0092,
-    "cheap_half": true,
-    "rule_pick": false,
-    "signals": {
-     "vc_director": 0,
-     "serial_exec": 0,
-     "exec_prior_scaleup": 0,
-     "board_pro": 0,
-     "hub": 0,
-     "de_out_of_state": 0,
-     "broker": 0,
-     "rule506c": 0
-    },
-    "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2058020&type=D"
    },
    {
     "filed": "20261214",
