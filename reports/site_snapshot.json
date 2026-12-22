@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19T14:33:05.668102+00:00",
+ "generated": "2026-12-22T14:35:13.634549+00:00",
  "assumptions": {
   "floor": 2000000.0,
   "ipo_value": 500000000.0,
@@ -4304,33 +4304,59 @@
   "note": "HOLDOUT ALREADY SPENT - this is the cached single-touch result, not a re-run."
  },
  "live": {
-  "generated": "2026-12-19T14:33:02.870796+00:00",
+  "generated": "2026-12-22T14:35:01.307288+00:00",
   "model": "round-4 Form D model",
   "days": [
+   "2026-12-21",
    "2026-12-18",
    "2026-12-17",
    "2026-12-16",
-   "2026-12-15",
-   "2026-12-14"
+   "2026-12-15"
   ],
-  "filings_seen": 1094,
-  "scored": 49,
-  "rule_picks": 2,
+  "filings_seen": 1053,
+  "scored": 53,
+  "rule_picks": 3,
   "dropped": {
-   "fund_like": 680,
+   "fund_like": 630,
    "parse_failed": 0,
    "amendment": 0,
-   "not_startup": 344,
-   "size_out_of_range": 21,
+   "not_startup": 348,
+   "size_out_of_range": 22,
    "not_first_raise": 15
   },
   "fetch": {
-   "calls": 419,
+   "calls": 428,
    "failed": 0,
    "throttled_429": 0
   },
   "rule": "first Form D, raise below $2.0M, quality score in the top half",
   "rows": [
+   {
+    "filed": "20261221",
+    "cik": "2171128",
+    "name": "Eubiosis Labs Inc.",
+    "city": "Los Angeles",
+    "state": "CA",
+    "industry": "Biotechnology",
+    "amount": 1250000.0,
+    "first_raise": true,
+    "quality_pct": 0.933,
+    "p_growth20": 0.0775,
+    "p_exit": 0.0544,
+    "cheap_half": true,
+    "rule_pick": true,
+    "signals": {
+     "vc_director": 0,
+     "serial_exec": 0,
+     "exec_prior_scaleup": 0,
+     "board_pro": 0,
+     "hub": 0,
+     "de_out_of_state": 1,
+     "broker": 0,
+     "rule506c": 0
+    },
+    "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2171128&type=D"
+   },
    {
     "filed": "20261217",
     "cik": "2170631",
@@ -4462,32 +4488,6 @@
     "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2103815&type=D"
    },
    {
-    "filed": "20261214",
-    "cik": "2168584",
-    "name": "Sportiv, Inc.",
-    "city": "NEW YORK",
-    "state": "NY",
-    "industry": "Other",
-    "amount": 4719998.0,
-    "first_raise": true,
-    "quality_pct": 0.807,
-    "p_growth20": 0.152,
-    "p_exit": 0.0664,
-    "cheap_half": false,
-    "rule_pick": false,
-    "signals": {
-     "vc_director": 1,
-     "serial_exec": 0,
-     "exec_prior_scaleup": 0,
-     "board_pro": 1,
-     "hub": 1,
-     "de_out_of_state": 1,
-     "broker": 0,
-     "rule506c": 0
-    },
-    "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2168584&type=D"
-   },
-   {
     "filed": "20261218",
     "cik": "2151388",
     "name": "Reliever, Inc.",
@@ -4540,32 +4540,6 @@
     "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2165715&type=D"
    },
    {
-    "filed": "20261214",
-    "cik": "2169698",
-    "name": "Archimedes Vascular, Inc.",
-    "city": "IRVINE",
-    "state": "CA",
-    "industry": "Other Health Care",
-    "amount": 9399995.0,
-    "first_raise": true,
-    "quality_pct": 0.72,
-    "p_growth20": 0.2145,
-    "p_exit": 0.0479,
-    "cheap_half": false,
-    "rule_pick": false,
-    "signals": {
-     "vc_director": 1,
-     "serial_exec": 0,
-     "exec_prior_scaleup": 0,
-     "board_pro": 1,
-     "hub": 0,
-     "de_out_of_state": 1,
-     "broker": 0,
-     "rule506c": 0
-    },
-    "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2169698&type=D"
-   },
-   {
     "filed": "20261216",
     "cik": "2042705",
     "name": "Klothea Bio, Inc.",
@@ -4616,6 +4590,32 @@
      "rule506c": 0
     },
     "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2023614&type=D"
+   },
+   {
+    "filed": "20261221",
+    "cik": "2044572",
+    "name": "Overstory Health, Inc.",
+    "city": "BOSTON",
+    "state": "MA",
+    "industry": "Other Health Care",
+    "amount": 300000.0,
+    "first_raise": false,
+    "quality_pct": 0.701,
+    "p_growth20": 0.0393,
+    "p_exit": 0.0337,
+    "cheap_half": true,
+    "rule_pick": false,
+    "signals": {
+     "vc_director": 1,
+     "serial_exec": 1,
+     "exec_prior_scaleup": 1,
+     "board_pro": 1,
+     "hub": 1,
+     "de_out_of_state": 1,
+     "broker": 0,
+     "rule506c": 0
+    },
+    "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2044572&type=D"
    },
    {
     "filed": "20261216",
@@ -4956,6 +4956,58 @@
     "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2166089&type=D"
    },
    {
+    "filed": "20261221",
+    "cik": "2170664",
+    "name": "Huckleberry Signals, Inc.",
+    "city": "FRENCHTOWN",
+    "state": "MT",
+    "industry": "Other Technology",
+    "amount": 500000.0,
+    "first_raise": true,
+    "quality_pct": 0.417,
+    "p_growth20": 0.0297,
+    "p_exit": 0.019,
+    "cheap_half": true,
+    "rule_pick": false,
+    "signals": {
+     "vc_director": 0,
+     "serial_exec": 0,
+     "exec_prior_scaleup": 0,
+     "board_pro": 0,
+     "hub": 0,
+     "de_out_of_state": 1,
+     "broker": 0,
+     "rule506c": 0
+    },
+    "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2170664&type=D"
+   },
+   {
+    "filed": "20261221",
+    "cik": "2080584",
+    "name": "Arrellio, Inc.",
+    "city": "Austin",
+    "state": "TX",
+    "industry": "Other Technology",
+    "amount": 1249984.0,
+    "first_raise": false,
+    "quality_pct": 0.402,
+    "p_growth20": 0.0404,
+    "p_exit": 0.0321,
+    "cheap_half": true,
+    "rule_pick": false,
+    "signals": {
+     "vc_director": 0,
+     "serial_exec": 1,
+     "exec_prior_scaleup": 0,
+     "board_pro": 0,
+     "hub": 0,
+     "de_out_of_state": 1,
+     "broker": 0,
+     "rule506c": 0
+    },
+    "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2080584&type=D"
+   },
+   {
     "filed": "20261218",
     "cik": "1987157",
     "name": "Pace Surgical, Inc.",
@@ -5006,58 +5058,6 @@
      "rule506c": 0
     },
     "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1962568&type=D"
-   },
-   {
-    "filed": "20261214",
-    "cik": "2048462",
-    "name": "GRIPP, Inc.",
-    "city": "KEWASKUM",
-    "state": "WI",
-    "industry": "Other Technology",
-    "amount": 293000.0,
-    "first_raise": false,
-    "quality_pct": 0.365,
-    "p_growth20": 0.0127,
-    "p_exit": 0.0209,
-    "cheap_half": true,
-    "rule_pick": false,
-    "signals": {
-     "vc_director": 0,
-     "serial_exec": 1,
-     "exec_prior_scaleup": 1,
-     "board_pro": 0,
-     "hub": 0,
-     "de_out_of_state": 1,
-     "broker": 0,
-     "rule506c": 0
-    },
-    "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2048462&type=D"
-   },
-   {
-    "filed": "20261214",
-    "cik": "2168396",
-    "name": "Alita Technologies, Inc.",
-    "city": "Mount Pleasant",
-    "state": "SC",
-    "industry": "Other Technology",
-    "amount": 2520619.0,
-    "first_raise": true,
-    "quality_pct": 0.323,
-    "p_growth20": 0.0657,
-    "p_exit": 0.0293,
-    "cheap_half": false,
-    "rule_pick": false,
-    "signals": {
-     "vc_director": 0,
-     "serial_exec": 0,
-     "exec_prior_scaleup": 0,
-     "board_pro": 0,
-     "hub": 0,
-     "de_out_of_state": 1,
-     "broker": 0,
-     "rule506c": 0
-    },
-    "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2168396&type=D"
    },
    {
     "filed": "20261215",
@@ -5136,6 +5136,32 @@
      "rule506c": 0
     },
     "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2171155&type=D"
+   },
+   {
+    "filed": "20261221",
+    "cik": "2170979",
+    "name": "Fodere Inc.",
+    "city": "MIAMI BEACH",
+    "state": "FL",
+    "industry": "Manufacturing",
+    "amount": 250000.0,
+    "first_raise": true,
+    "quality_pct": 0.284,
+    "p_growth20": 0.0086,
+    "p_exit": 0.0185,
+    "cheap_half": true,
+    "rule_pick": false,
+    "signals": {
+     "vc_director": 0,
+     "serial_exec": 1,
+     "exec_prior_scaleup": 1,
+     "board_pro": 1,
+     "hub": 0,
+     "de_out_of_state": 1,
+     "broker": 0,
+     "rule506c": 1
+    },
+    "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2170979&type=D"
    },
    {
     "filed": "20261217",
@@ -5294,6 +5320,58 @@
     "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2171245&type=D"
    },
    {
+    "filed": "20261221",
+    "cik": "2171025",
+    "name": "Cadenza AI, Inc.",
+    "city": "LOS ANGELES",
+    "state": "CA",
+    "industry": "Other Technology",
+    "amount": 100000.0,
+    "first_raise": true,
+    "quality_pct": 0.194,
+    "p_growth20": 0.0059,
+    "p_exit": 0.0098,
+    "cheap_half": true,
+    "rule_pick": false,
+    "signals": {
+     "vc_director": 0,
+     "serial_exec": 0,
+     "exec_prior_scaleup": 0,
+     "board_pro": 0,
+     "hub": 0,
+     "de_out_of_state": 1,
+     "broker": 0,
+     "rule506c": 0
+    },
+    "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2171025&type=D"
+   },
+   {
+    "filed": "20261221",
+    "cik": "2167779",
+    "name": "RoadGame, Inc.",
+    "city": "UPPER MARLBORO",
+    "state": "MD",
+    "industry": "Other Technology",
+    "amount": 100000.0,
+    "first_raise": true,
+    "quality_pct": 0.188,
+    "p_growth20": 0.0053,
+    "p_exit": 0.0118,
+    "cheap_half": true,
+    "rule_pick": false,
+    "signals": {
+     "vc_director": 0,
+     "serial_exec": 0,
+     "exec_prior_scaleup": 0,
+     "board_pro": 0,
+     "hub": 0,
+     "de_out_of_state": 1,
+     "broker": 0,
+     "rule506c": 0
+    },
+    "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2167779&type=D"
+   },
+   {
     "filed": "20261215",
     "cik": "2165959",
     "name": "Green Records Technology Inc.",
@@ -5318,6 +5396,32 @@
      "rule506c": 0
     },
     "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2165959&type=D"
+   },
+   {
+    "filed": "20261221",
+    "cik": "2171180",
+    "name": "Grace Care Navigation Services, Inc",
+    "city": "Wilmington",
+    "state": "DE",
+    "industry": "Other Health Care",
+    "amount": 1324286.0,
+    "first_raise": true,
+    "quality_pct": 0.17,
+    "p_growth20": 0.041,
+    "p_exit": 0.0096,
+    "cheap_half": true,
+    "rule_pick": false,
+    "signals": {
+     "vc_director": 0,
+     "serial_exec": 1,
+     "exec_prior_scaleup": 0,
+     "board_pro": 0,
+     "hub": 0,
+     "de_out_of_state": 0,
+     "broker": 0,
+     "rule506c": 0
+    },
+    "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2171180&type=D"
    },
    {
     "filed": "20261216",
@@ -5370,6 +5474,32 @@
      "rule506c": 0
     },
     "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2170027&type=D"
+   },
+   {
+    "filed": "20261221",
+    "cik": "2170983",
+    "name": "SiTera Inc.",
+    "city": "TORRANCE",
+    "state": "CA",
+    "industry": "Other",
+    "amount": 1024999.0,
+    "first_raise": true,
+    "quality_pct": 0.134,
+    "p_growth20": 0.0221,
+    "p_exit": 0.0206,
+    "cheap_half": true,
+    "rule_pick": false,
+    "signals": {
+     "vc_director": 0,
+     "serial_exec": 0,
+     "exec_prior_scaleup": 0,
+     "board_pro": 0,
+     "hub": 0,
+     "de_out_of_state": 1,
+     "broker": 0,
+     "rule506c": 0
+    },
+    "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2170983&type=D"
    },
    {
     "filed": "20261217",
@@ -5554,48 +5684,22 @@
     "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2165165&type=D"
    },
    {
-    "filed": "20261214",
-    "cik": "2161617",
-    "name": "EarlySignal Diagnostics, Inc.",
-    "city": "CATHEDRAL CITY",
-    "state": "CA",
-    "industry": "Other Health Care",
-    "amount": 1500000.0,
-    "first_raise": true,
-    "quality_pct": 0.02,
-    "p_growth20": 0.0258,
-    "p_exit": 0.0084,
-    "cheap_half": true,
-    "rule_pick": false,
-    "signals": {
-     "vc_director": 0,
-     "serial_exec": 1,
-     "exec_prior_scaleup": 0,
-     "board_pro": 0,
-     "hub": 0,
-     "de_out_of_state": 0,
-     "broker": 0,
-     "rule506c": 0
-    },
-    "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2161617&type=D"
-   },
-   {
-    "filed": "20261214",
-    "cik": "2017801",
-    "name": "Surf Lakes Global, Inc.",
-    "city": "Dover",
+    "filed": "20261221",
+    "cik": "2170043",
+    "name": "Ability.AI Inc.",
+    "city": "NEWARK",
     "state": "DE",
-    "industry": "Other Technology",
-    "amount": 1000000.0,
-    "first_raise": false,
-    "quality_pct": 0.005,
-    "p_growth20": 0.0114,
-    "p_exit": 0.009,
+    "industry": "Other",
+    "amount": 1057500.0,
+    "first_raise": true,
+    "quality_pct": 0.034,
+    "p_growth20": 0.0298,
+    "p_exit": 0.0124,
     "cheap_half": true,
     "rule_pick": false,
     "signals": {
      "vc_director": 0,
-     "serial_exec": 1,
+     "serial_exec": 0,
      "exec_prior_scaleup": 0,
      "board_pro": 0,
      "hub": 0,
@@ -5603,7 +5707,7 @@
      "broker": 0,
      "rule506c": 0
     },
-    "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2017801&type=D"
+    "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2170043&type=D"
    }
   ]
  },
