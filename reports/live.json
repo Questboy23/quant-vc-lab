@@ -1,26 +1,26 @@
 {
- "generated": "2026-12-22T14:35:01.307288+00:00",
+ "generated": "2026-12-23T14:35:57.385031+00:00",
  "model": "round-4 Form D model",
  "days": [
+  "2026-12-22",
   "2026-12-21",
   "2026-12-18",
   "2026-12-17",
-  "2026-12-16",
-  "2026-12-15"
+  "2026-12-16"
  ],
- "filings_seen": 1053,
- "scored": 53,
+ "filings_seen": 1132,
+ "scored": 55,
  "rule_picks": 3,
  "dropped": {
-  "fund_like": 630,
+  "fund_like": 708,
   "parse_failed": 0,
   "amendment": 0,
   "not_startup": 348,
-  "size_out_of_range": 22,
-  "not_first_raise": 15
+  "size_out_of_range": 21,
+  "not_first_raise": 19
  },
  "fetch": {
-  "calls": 428,
+  "calls": 429,
   "failed": 0,
   "throttled_429": 0
  },
@@ -157,6 +157,32 @@
    "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1972695&type=D"
   },
   {
+   "filed": "20261222",
+   "cik": "2064003",
+   "name": "Vardera Labs Inc.",
+   "city": "Boston",
+   "state": "MA",
+   "industry": "Other Technology",
+   "amount": 1265673.0,
+   "first_raise": false,
+   "quality_pct": 0.896,
+   "p_growth20": 0.0975,
+   "p_exit": 0.0432,
+   "cheap_half": true,
+   "rule_pick": false,
+   "signals": {
+    "vc_director": 1,
+    "serial_exec": 1,
+    "exec_prior_scaleup": 0,
+    "board_pro": 1,
+    "hub": 1,
+    "de_out_of_state": 1,
+    "broker": 0,
+    "rule506c": 0
+   },
+   "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2064003&type=D"
+  },
+  {
    "filed": "20261217",
    "cik": "2103815",
    "name": "Filmless AI, Inc.",
@@ -181,6 +207,32 @@
     "rule506c": 0
    },
    "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2103815&type=D"
+  },
+  {
+   "filed": "20261222",
+   "cik": "2083534",
+   "name": "Cadenza Bio, Inc.",
+   "city": "Oklahoma City",
+   "state": "OK",
+   "industry": "Biotechnology",
+   "amount": 1023266.0,
+   "first_raise": false,
+   "quality_pct": 0.787,
+   "p_growth20": 0.0508,
+   "p_exit": 0.0483,
+   "cheap_half": true,
+   "rule_pick": false,
+   "signals": {
+    "vc_director": 0,
+    "serial_exec": 1,
+    "exec_prior_scaleup": 0,
+    "board_pro": 0,
+    "hub": 0,
+    "de_out_of_state": 1,
+    "broker": 0,
+    "rule506c": 0
+   },
+   "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2083534&type=D"
   },
   {
    "filed": "20261218",
@@ -233,6 +285,32 @@
     "rule506c": 0
    },
    "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2165715&type=D"
+  },
+  {
+   "filed": "20261222",
+   "cik": "2066836",
+   "name": "Conexeu Sciences Inc.",
+   "city": "RENO",
+   "state": "NV",
+   "industry": "Biotechnology",
+   "amount": 175722.0,
+   "first_raise": false,
+   "quality_pct": 0.711,
+   "p_growth20": 0.0156,
+   "p_exit": 0.0453,
+   "cheap_half": true,
+   "rule_pick": false,
+   "signals": {
+    "vc_director": 0,
+    "serial_exec": 1,
+    "exec_prior_scaleup": 1,
+    "board_pro": 1,
+    "hub": 0,
+    "de_out_of_state": 0,
+    "broker": 0,
+    "rule506c": 0
+   },
+   "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2066836&type=D"
   },
   {
    "filed": "20261216",
@@ -495,32 +573,6 @@
    "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2170238&type=D"
   },
   {
-   "filed": "20261215",
-   "cik": "1683389",
-   "name": "Valid8 Financial, Inc.",
-   "city": "BOULDER",
-   "state": "CO",
-   "industry": "Other",
-   "amount": 875000.0,
-   "first_raise": false,
-   "quality_pct": 0.488,
-   "p_growth20": 0.0423,
-   "p_exit": 0.0259,
-   "cheap_half": true,
-   "rule_pick": false,
-   "signals": {
-    "vc_director": 1,
-    "serial_exec": 1,
-    "exec_prior_scaleup": 0,
-    "board_pro": 1,
-    "hub": 0,
-    "de_out_of_state": 1,
-    "broker": 0,
-    "rule506c": 0
-   },
-   "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1683389&type=D"
-  },
-  {
    "filed": "20261217",
    "cik": "2157174",
    "name": "Table Labs Inc.",
@@ -755,32 +807,6 @@
    "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1962568&type=D"
   },
   {
-   "filed": "20261215",
-   "cik": "2149639",
-   "name": "Harbor OpCo, Inc.",
-   "city": "DOVER",
-   "state": "DE",
-   "industry": "Other Technology",
-   "amount": 3377974.0,
-   "first_raise": true,
-   "quality_pct": 0.309,
-   "p_growth20": 0.0686,
-   "p_exit": 0.0309,
-   "cheap_half": false,
-   "rule_pick": false,
-   "signals": {
-    "vc_director": 0,
-    "serial_exec": 0,
-    "exec_prior_scaleup": 0,
-    "board_pro": 0,
-    "hub": 0,
-    "de_out_of_state": 0,
-    "broker": 0,
-    "rule506c": 0
-   },
-   "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2149639&type=D"
-  },
-  {
    "filed": "20261216",
    "cik": "2014531",
    "name": "Petfive Brands Global Holding Inc.",
@@ -833,6 +859,32 @@
    "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2171155&type=D"
   },
   {
+   "filed": "20261222",
+   "cik": "2169258",
+   "name": "World of Hurt Inc.",
+   "city": "GLENDALE",
+   "state": "CA",
+   "industry": "Other Health Care",
+   "amount": 225000.0,
+   "first_raise": true,
+   "quality_pct": 0.29,
+   "p_growth20": 0.015,
+   "p_exit": 0.0129,
+   "cheap_half": true,
+   "rule_pick": false,
+   "signals": {
+    "vc_director": 0,
+    "serial_exec": 1,
+    "exec_prior_scaleup": 0,
+    "board_pro": 0,
+    "hub": 0,
+    "de_out_of_state": 1,
+    "broker": 0,
+    "rule506c": 0
+   },
+   "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2169258&type=D"
+  },
+  {
    "filed": "20261221",
    "cik": "2170979",
    "name": "Fodere Inc.",
@@ -883,58 +935,6 @@
     "rule506c": 0
    },
    "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2049431&type=D"
-  },
-  {
-   "filed": "20261215",
-   "cik": "2168814",
-   "name": "StratX Landfill Covers Corp",
-   "city": "WASHINGTON",
-   "state": "DC",
-   "industry": "Environmental Services",
-   "amount": 252000.0,
-   "first_raise": true,
-   "quality_pct": 0.276,
-   "p_growth20": 0.0165,
-   "p_exit": 0.0143,
-   "cheap_half": true,
-   "rule_pick": false,
-   "signals": {
-    "vc_director": 0,
-    "serial_exec": 0,
-    "exec_prior_scaleup": 0,
-    "board_pro": 0,
-    "hub": 0,
-    "de_out_of_state": 1,
-    "broker": 0,
-    "rule506c": 0
-   },
-   "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2168814&type=D"
-  },
-  {
-   "filed": "20261215",
-   "cik": "2170404",
-   "name": "SafeLife Inc.",
-   "city": "MINNEAPOLIS",
-   "state": "MN",
-   "industry": "Other Technology",
-   "amount": 130000.0,
-   "first_raise": true,
-   "quality_pct": 0.265,
-   "p_growth20": 0.0087,
-   "p_exit": 0.0163,
-   "cheap_half": true,
-   "rule_pick": false,
-   "signals": {
-    "vc_director": 0,
-    "serial_exec": 0,
-    "exec_prior_scaleup": 0,
-    "board_pro": 0,
-    "hub": 0,
-    "de_out_of_state": 1,
-    "broker": 0,
-    "rule506c": 0
-   },
-   "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2170404&type=D"
   },
   {
    "filed": "20261217",
@@ -1015,6 +1015,58 @@
    "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2171245&type=D"
   },
   {
+   "filed": "20261222",
+   "cik": "1916162",
+   "name": "Horne Technologies, Inc.",
+   "city": "LONGMONT",
+   "state": "CO",
+   "industry": "Other Technology",
+   "amount": 3042818.0,
+   "first_raise": false,
+   "quality_pct": 0.235,
+   "p_growth20": 0.0672,
+   "p_exit": 0.0303,
+   "cheap_half": false,
+   "rule_pick": false,
+   "signals": {
+    "vc_director": 1,
+    "serial_exec": 0,
+    "exec_prior_scaleup": 0,
+    "board_pro": 1,
+    "hub": 0,
+    "de_out_of_state": 1,
+    "broker": 0,
+    "rule506c": 0
+   },
+   "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1916162&type=D"
+  },
+  {
+   "filed": "20261222",
+   "cik": "2168284",
+   "name": "Helios Core Holding, Inc.",
+   "city": "NOVI",
+   "state": "MI",
+   "industry": "Other Technology",
+   "amount": 250000.0,
+   "first_raise": true,
+   "quality_pct": 0.208,
+   "p_growth20": 0.0116,
+   "p_exit": 0.0121,
+   "cheap_half": true,
+   "rule_pick": false,
+   "signals": {
+    "vc_director": 0,
+    "serial_exec": 0,
+    "exec_prior_scaleup": 0,
+    "board_pro": 0,
+    "hub": 0,
+    "de_out_of_state": 1,
+    "broker": 0,
+    "rule506c": 0
+   },
+   "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2168284&type=D"
+  },
+  {
    "filed": "20261221",
    "cik": "2171025",
    "name": "Cadenza AI, Inc.",
@@ -1065,32 +1117,6 @@
     "rule506c": 0
    },
    "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2167779&type=D"
-  },
-  {
-   "filed": "20261215",
-   "cik": "2165959",
-   "name": "Green Records Technology Inc.",
-   "city": "DOVER",
-   "state": "DE",
-   "industry": "Manufacturing",
-   "amount": 8080000.0,
-   "first_raise": true,
-   "quality_pct": 0.176,
-   "p_growth20": 0.0725,
-   "p_exit": 0.0271,
-   "cheap_half": false,
-   "rule_pick": false,
-   "signals": {
-    "vc_director": 1,
-    "serial_exec": 1,
-    "exec_prior_scaleup": 1,
-    "board_pro": 1,
-    "hub": 0,
-    "de_out_of_state": 0,
-    "broker": 0,
-    "rule506c": 0
-   },
-   "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2165959&type=D"
   },
   {
    "filed": "20261221",
@@ -1145,21 +1171,47 @@
    "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2170191&type=D"
   },
   {
-   "filed": "20261215",
-   "cik": "2170027",
-   "name": "Bolton Septic Parent, Inc.",
-   "city": "YPSILANTI",
-   "state": "MI",
-   "industry": "Other",
-   "amount": 2000000.0,
+   "filed": "20261222",
+   "cik": "2166093",
+   "name": "Affiniti Solutions, Inc.",
+   "city": "Cuyahoga Falls",
+   "state": "OH",
+   "industry": "Other Technology",
+   "amount": 211689.0,
    "first_raise": true,
-   "quality_pct": 0.149,
-   "p_growth20": 0.0607,
-   "p_exit": 0.0216,
-   "cheap_half": false,
+   "quality_pct": 0.166,
+   "p_growth20": 0.0098,
+   "p_exit": 0.0136,
+   "cheap_half": true,
    "rule_pick": false,
    "signals": {
     "vc_director": 1,
+    "serial_exec": 1,
+    "exec_prior_scaleup": 1,
+    "board_pro": 1,
+    "hub": 0,
+    "de_out_of_state": 1,
+    "broker": 0,
+    "rule506c": 0
+   },
+   "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2166093&type=D"
+  },
+  {
+   "filed": "20261222",
+   "cik": "2126993",
+   "name": "Wealth Building Technologies, Inc.",
+   "city": "ATLANTA",
+   "state": "GA",
+   "industry": "Other Technology",
+   "amount": 4983500.0,
+   "first_raise": false,
+   "quality_pct": 0.135,
+   "p_growth20": 0.0836,
+   "p_exit": 0.0209,
+   "cheap_half": false,
+   "rule_pick": false,
+   "signals": {
+    "vc_director": 0,
     "serial_exec": 1,
     "exec_prior_scaleup": 0,
     "board_pro": 1,
@@ -1168,7 +1220,7 @@
     "broker": 0,
     "rule506c": 0
    },
-   "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2170027&type=D"
+   "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2126993&type=D"
   },
   {
    "filed": "20261221",
@@ -1223,30 +1275,30 @@
    "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2170307&type=D"
   },
   {
-   "filed": "20261215",
-   "cik": "2170043",
-   "name": "Ability.AI Inc.",
-   "city": "NEWARK",
-   "state": "DE",
-   "industry": "Other",
-   "amount": 500000.0,
+   "filed": "20261222",
+   "cik": "2013107",
+   "name": "Members Mobile Inc.",
+   "city": "BROOMFIELD",
+   "state": "CO",
+   "industry": "Telecommunications",
+   "amount": 2250000.0,
    "first_raise": true,
-   "quality_pct": 0.09,
-   "p_growth20": 0.0196,
-   "p_exit": 0.0089,
-   "cheap_half": true,
+   "quality_pct": 0.098,
+   "p_growth20": 0.0259,
+   "p_exit": 0.0303,
+   "cheap_half": false,
    "rule_pick": false,
    "signals": {
     "vc_director": 0,
-    "serial_exec": 0,
+    "serial_exec": 1,
     "exec_prior_scaleup": 0,
     "board_pro": 0,
     "hub": 0,
-    "de_out_of_state": 0,
-    "broker": 0,
+    "de_out_of_state": 1,
+    "broker": 1,
     "rule506c": 0
    },
-   "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2170043&type=D"
+   "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2013107&type=D"
   },
   {
    "filed": "20261216",
@@ -1353,17 +1405,17 @@
    "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2170440&type=D"
   },
   {
-   "filed": "20261215",
-   "cik": "2165165",
-   "name": "Myrians Inc",
-   "city": "SIOUX FALLS",
-   "state": "SD",
+   "filed": "20261222",
+   "cik": "2170317",
+   "name": "Triple 8 Mines, Inc.",
+   "city": "SHERIDAN",
+   "state": "WY",
    "industry": "Other",
-   "amount": 300000.0,
+   "amount": 500025.0,
    "first_raise": true,
-   "quality_pct": 0.042,
-   "p_growth20": 0.0053,
-   "p_exit": 0.0104,
+   "quality_pct": 0.047,
+   "p_growth20": 0.0104,
+   "p_exit": 0.0098,
    "cheap_half": true,
    "rule_pick": false,
    "signals": {
@@ -1374,9 +1426,9 @@
     "hub": 0,
     "de_out_of_state": 0,
     "broker": 0,
-    "rule506c": 0
+    "rule506c": 1
    },
-   "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2165165&type=D"
+   "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2170317&type=D"
   },
   {
    "filed": "20261221",
