@@ -1,27 +1,27 @@
 {
- "generated": "2026-12-24T14:33:24.836801+00:00",
+ "generated": "2026-12-25T14:32:30.431797+00:00",
  "model": "round-4 Form D model",
  "days": [
+  "2026-12-24",
   "2026-12-23",
   "2026-12-22",
   "2026-12-21",
-  "2026-12-18",
-  "2026-12-17"
+  "2026-12-18"
  ],
- "filings_seen": 1120,
- "scored": 60,
- "rule_picks": 3,
+ "filings_seen": 865,
+ "scored": 47,
+ "rule_picks": 2,
  "dropped": {
-  "fund_like": 680,
+  "fund_like": 519,
   "parse_failed": 0,
   "amendment": 0,
-  "not_startup": 359,
-  "size_out_of_range": 21,
-  "not_first_raise": 19
+  "not_startup": 281,
+  "size_out_of_range": 18,
+  "not_first_raise": 14
  },
  "fetch": {
-  "calls": 445,
-  "failed": 0,
+  "calls": 351,
+  "failed": 1,
   "throttled_429": 0
  },
  "rule": "first Form D, raise below $2.0M, quality score in the top half",
@@ -51,32 +51,6 @@
     "rule506c": 0
    },
    "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2171128&type=D"
-  },
-  {
-   "filed": "20261217",
-   "cik": "2170631",
-   "name": "StringBee Inc.",
-   "city": "BELMONT",
-   "state": "CA",
-   "industry": "Other Technology",
-   "amount": 750000.0,
-   "first_raise": true,
-   "quality_pct": 0.739,
-   "p_growth20": 0.0519,
-   "p_exit": 0.0349,
-   "cheap_half": true,
-   "rule_pick": true,
-   "signals": {
-    "vc_director": 0,
-    "serial_exec": 0,
-    "exec_prior_scaleup": 0,
-    "board_pro": 0,
-    "hub": 1,
-    "de_out_of_state": 1,
-    "broker": 0,
-    "rule506c": 0
-   },
-   "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2170631&type=D"
   },
   {
    "filed": "20261223",
@@ -181,32 +155,6 @@
     "rule506c": 0
    },
    "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2064003&type=D"
-  },
-  {
-   "filed": "20261217",
-   "cik": "2103815",
-   "name": "Filmless AI, Inc.",
-   "city": "SAN FRANCISCO",
-   "state": "CA",
-   "industry": "Other",
-   "amount": 2000000.0,
-   "first_raise": false,
-   "quality_pct": 0.816,
-   "p_growth20": 0.1542,
-   "p_exit": 0.0269,
-   "cheap_half": false,
-   "rule_pick": false,
-   "signals": {
-    "vc_director": 0,
-    "serial_exec": 1,
-    "exec_prior_scaleup": 0,
-    "board_pro": 0,
-    "hub": 1,
-    "de_out_of_state": 1,
-    "broker": 0,
-    "rule506c": 0
-   },
-   "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2103815&type=D"
   },
   {
    "filed": "20261222",
@@ -391,84 +339,6 @@
    "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2167799&type=D"
   },
   {
-   "filed": "20261217",
-   "cik": "2157174",
-   "name": "Table Labs Inc.",
-   "city": "BROOKLYN",
-   "state": "NY",
-   "industry": "Other",
-   "amount": 4874994.0,
-   "first_raise": true,
-   "quality_pct": 0.613,
-   "p_growth20": 0.1386,
-   "p_exit": 0.0373,
-   "cheap_half": false,
-   "rule_pick": false,
-   "signals": {
-    "vc_director": 0,
-    "serial_exec": 0,
-    "exec_prior_scaleup": 0,
-    "board_pro": 1,
-    "hub": 0,
-    "de_out_of_state": 1,
-    "broker": 0,
-    "rule506c": 0
-   },
-   "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2157174&type=D"
-  },
-  {
-   "filed": "20261217",
-   "cik": "2041443",
-   "name": "Hello Soju Inc.",
-   "city": "Venice",
-   "state": "CA",
-   "industry": "Other",
-   "amount": 5000000.0,
-   "first_raise": false,
-   "quality_pct": 0.545,
-   "p_growth20": 0.1021,
-   "p_exit": 0.0502,
-   "cheap_half": false,
-   "rule_pick": false,
-   "signals": {
-    "vc_director": 0,
-    "serial_exec": 1,
-    "exec_prior_scaleup": 0,
-    "board_pro": 1,
-    "hub": 0,
-    "de_out_of_state": 1,
-    "broker": 0,
-    "rule506c": 0
-   },
-   "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2041443&type=D"
-  },
-  {
-   "filed": "20261217",
-   "cik": "2168266",
-   "name": "Autofac Industries, Inc.",
-   "city": "KENT",
-   "state": "WA",
-   "industry": "Manufacturing",
-   "amount": 4071000.0,
-   "first_raise": true,
-   "quality_pct": 0.49,
-   "p_growth20": 0.1093,
-   "p_exit": 0.0302,
-   "cheap_half": false,
-   "rule_pick": false,
-   "signals": {
-    "vc_director": 0,
-    "serial_exec": 0,
-    "exec_prior_scaleup": 0,
-    "board_pro": 0,
-    "hub": 0,
-    "de_out_of_state": 1,
-    "broker": 0,
-    "rule506c": 0
-   },
-   "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2168266&type=D"
-  },
-  {
    "filed": "20261218",
    "cik": "2170238",
    "name": "Dash 2 Dynamics, Inc.",
@@ -493,58 +363,6 @@
     "rule506c": 0
    },
    "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2170238&type=D"
-  },
-  {
-   "filed": "20261217",
-   "cik": "2157174",
-   "name": "Table Labs Inc.",
-   "city": "BROOKLYN",
-   "state": "NY",
-   "industry": "Other",
-   "amount": 999999.0,
-   "first_raise": true,
-   "quality_pct": 0.482,
-   "p_growth20": 0.0479,
-   "p_exit": 0.0252,
-   "cheap_half": true,
-   "rule_pick": false,
-   "signals": {
-    "vc_director": 0,
-    "serial_exec": 0,
-    "exec_prior_scaleup": 0,
-    "board_pro": 1,
-    "hub": 0,
-    "de_out_of_state": 1,
-    "broker": 0,
-    "rule506c": 0
-   },
-   "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2157174&type=D"
-  },
-  {
-   "filed": "20261217",
-   "cik": "2170244",
-   "name": "DealerCopilot.ai, Inc.",
-   "city": "CHARLESTON",
-   "state": "SC",
-   "industry": "Other Technology",
-   "amount": 4999279.0,
-   "first_raise": true,
-   "quality_pct": 0.467,
-   "p_growth20": 0.1936,
-   "p_exit": 0.0262,
-   "cheap_half": false,
-   "rule_pick": false,
-   "signals": {
-    "vc_director": 1,
-    "serial_exec": 1,
-    "exec_prior_scaleup": 0,
-    "board_pro": 1,
-    "hub": 0,
-    "de_out_of_state": 1,
-    "broker": 0,
-    "rule506c": 0
-   },
-   "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2170244&type=D"
   },
   {
    "filed": "20261223",
@@ -885,32 +703,6 @@
    "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2170979&type=D"
   },
   {
-   "filed": "20261217",
-   "cik": "2049431",
-   "name": "Ocean Orthopedics, Inc.",
-   "city": "WESTPORT",
-   "state": "MA",
-   "industry": "Other Technology",
-   "amount": 275000.0,
-   "first_raise": false,
-   "quality_pct": 0.277,
-   "p_growth20": 0.0145,
-   "p_exit": 0.0152,
-   "cheap_half": true,
-   "rule_pick": false,
-   "signals": {
-    "vc_director": 0,
-    "serial_exec": 1,
-    "exec_prior_scaleup": 0,
-    "board_pro": 0,
-    "hub": 0,
-    "de_out_of_state": 1,
-    "broker": 0,
-    "rule506c": 0
-   },
-   "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2049431&type=D"
-  },
-  {
    "filed": "20261223",
    "cik": "2170934",
    "name": "Key Ortho, Inc.",
@@ -961,58 +753,6 @@
     "rule506c": 1
    },
    "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2170767&type=D"
-  },
-  {
-   "filed": "20261217",
-   "cik": "1970743",
-   "name": "RMX INDUSTRIES, INC.",
-   "city": "DALLAS",
-   "state": "TX",
-   "industry": "Other Technology",
-   "amount": 180000.0,
-   "first_raise": false,
-   "quality_pct": 0.257,
-   "p_growth20": 0.0088,
-   "p_exit": 0.0152,
-   "cheap_half": true,
-   "rule_pick": false,
-   "signals": {
-    "vc_director": 0,
-    "serial_exec": 1,
-    "exec_prior_scaleup": 0,
-    "board_pro": 1,
-    "hub": 0,
-    "de_out_of_state": 0,
-    "broker": 0,
-    "rule506c": 0
-   },
-   "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1970743&type=D"
-  },
-  {
-   "filed": "20261217",
-   "cik": "1970743",
-   "name": "RMX INDUSTRIES, INC.",
-   "city": "DALLAS",
-   "state": "TX",
-   "industry": "Other Technology",
-   "amount": 172500.0,
-   "first_raise": false,
-   "quality_pct": 0.255,
-   "p_growth20": 0.0085,
-   "p_exit": 0.015,
-   "cheap_half": true,
-   "rule_pick": false,
-   "signals": {
-    "vc_director": 0,
-    "serial_exec": 1,
-    "exec_prior_scaleup": 0,
-    "board_pro": 1,
-    "hub": 0,
-    "de_out_of_state": 0,
-    "broker": 0,
-    "rule506c": 0
-   },
-   "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1970743&type=D"
   },
   {
    "filed": "20261223",
@@ -1431,32 +1171,6 @@
    "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2170493&type=D"
   },
   {
-   "filed": "20261217",
-   "cik": "2170307",
-   "name": "RECOVER WATER REVENUE, INC.",
-   "city": "AUSTIN",
-   "state": "TX",
-   "industry": "Other Technology",
-   "amount": 5000000.0,
-   "first_raise": true,
-   "quality_pct": 0.129,
-   "p_growth20": 0.0746,
-   "p_exit": 0.0191,
-   "cheap_half": false,
-   "rule_pick": false,
-   "signals": {
-    "vc_director": 0,
-    "serial_exec": 1,
-    "exec_prior_scaleup": 0,
-    "board_pro": 0,
-    "hub": 0,
-    "de_out_of_state": 1,
-    "broker": 0,
-    "rule506c": 0
-   },
-   "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2170307&type=D"
-  },
-  {
    "filed": "20261222",
    "cik": "2013107",
    "name": "Members Mobile Inc.",
@@ -1481,58 +1195,6 @@
     "rule506c": 0
    },
    "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2013107&type=D"
-  },
-  {
-   "filed": "20261217",
-   "cik": "2163246",
-   "name": "Power Elements, Inc.",
-   "city": "Plano",
-   "state": "TX",
-   "industry": "Other",
-   "amount": 2000002.0,
-   "first_raise": true,
-   "quality_pct": 0.08,
-   "p_growth20": 0.0342,
-   "p_exit": 0.018,
-   "cheap_half": false,
-   "rule_pick": false,
-   "signals": {
-    "vc_director": 0,
-    "serial_exec": 0,
-    "exec_prior_scaleup": 0,
-    "board_pro": 0,
-    "hub": 0,
-    "de_out_of_state": 0,
-    "broker": 0,
-    "rule506c": 0
-   },
-   "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2163246&type=D"
-  },
-  {
-   "filed": "20261217",
-   "cik": "2170440",
-   "name": "Trulogik Inc.",
-   "city": "BALTIMORE",
-   "state": "MD",
-   "industry": "Other Technology",
-   "amount": 2250000.0,
-   "first_raise": true,
-   "quality_pct": 0.071,
-   "p_growth20": 0.0349,
-   "p_exit": 0.022,
-   "cheap_half": false,
-   "rule_pick": false,
-   "signals": {
-    "vc_director": 0,
-    "serial_exec": 0,
-    "exec_prior_scaleup": 0,
-    "board_pro": 0,
-    "hub": 0,
-    "de_out_of_state": 1,
-    "broker": 0,
-    "rule506c": 0
-   },
-   "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2170440&type=D"
   },
   {
    "filed": "20261222",
