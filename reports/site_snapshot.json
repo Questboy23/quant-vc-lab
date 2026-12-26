@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-25T14:32:32.882830+00:00",
+ "generated": "2026-12-26T15:03:21.839576+00:00",
  "assumptions": {
   "floor": 2000000.0,
   "ipo_value": 500000000.0,
@@ -4304,29 +4304,29 @@
   "note": "HOLDOUT ALREADY SPENT - this is the cached single-touch result, not a re-run."
  },
  "live": {
-  "generated": "2026-12-25T14:32:30.431797+00:00",
+  "generated": "2026-12-26T15:03:17.448628+00:00",
   "model": "round-4 Form D model",
   "days": [
+   "2026-12-25",
    "2026-12-24",
    "2026-12-23",
    "2026-12-22",
-   "2026-12-21",
-   "2026-12-18"
+   "2026-12-21"
   ],
-  "filings_seen": 865,
-  "scored": 47,
+  "filings_seen": 665,
+  "scored": 38,
   "rule_picks": 2,
   "dropped": {
-   "fund_like": 519,
+   "fund_like": 403,
    "parse_failed": 0,
    "amendment": 0,
-   "not_startup": 281,
-   "size_out_of_range": 18,
-   "not_first_raise": 14
+   "not_startup": 215,
+   "size_out_of_range": 9,
+   "not_first_raise": 13
   },
   "fetch": {
-   "calls": 351,
-   "failed": 1,
+   "calls": 267,
+   "failed": 2,
    "throttled_429": 0
   },
   "rule": "first Form D, raise below $2.0M, quality score in the top half",
@@ -4384,58 +4384,6 @@
     "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2171993&type=D"
    },
    {
-    "filed": "20261218",
-    "cik": "2171043",
-    "name": "Mundane Systems, Inc.",
-    "city": "PALO ALTO",
-    "state": "CA",
-    "industry": "Other Technology",
-    "amount": 11044996.0,
-    "first_raise": true,
-    "quality_pct": 0.919,
-    "p_growth20": 0.2794,
-    "p_exit": 0.075,
-    "cheap_half": false,
-    "rule_pick": false,
-    "signals": {
-     "vc_director": 0,
-     "serial_exec": 0,
-     "exec_prior_scaleup": 0,
-     "board_pro": 1,
-     "hub": 1,
-     "de_out_of_state": 1,
-     "broker": 0,
-     "rule506c": 0
-    },
-    "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2171043&type=D"
-   },
-   {
-    "filed": "20261218",
-    "cik": "1972695",
-    "name": "Virt Inc.",
-    "city": "HIGHLAND PARK",
-    "state": "IL",
-    "industry": "Other Technology",
-    "amount": 6254995.0,
-    "first_raise": true,
-    "quality_pct": 0.901,
-    "p_growth20": 0.1858,
-    "p_exit": 0.1119,
-    "cheap_half": false,
-    "rule_pick": false,
-    "signals": {
-     "vc_director": 1,
-     "serial_exec": 0,
-     "exec_prior_scaleup": 0,
-     "board_pro": 1,
-     "hub": 0,
-     "de_out_of_state": 1,
-     "broker": 0,
-     "rule506c": 0
-    },
-    "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1972695&type=D"
-   },
-   {
     "filed": "20261222",
     "cik": "2064003",
     "name": "Vardera Labs Inc.",
@@ -4486,32 +4434,6 @@
      "rule506c": 0
     },
     "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2083534&type=D"
-   },
-   {
-    "filed": "20261218",
-    "cik": "2151388",
-    "name": "Reliever, Inc.",
-    "city": "Minneapolis",
-    "state": "MN",
-    "industry": "Other",
-    "amount": 3000000.0,
-    "first_raise": true,
-    "quality_pct": 0.765,
-    "p_growth20": 0.1199,
-    "p_exit": 0.0482,
-    "cheap_half": false,
-    "rule_pick": false,
-    "signals": {
-     "vc_director": 1,
-     "serial_exec": 1,
-     "exec_prior_scaleup": 1,
-     "board_pro": 1,
-     "hub": 0,
-     "de_out_of_state": 1,
-     "broker": 0,
-     "rule506c": 0
-    },
-    "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2151388&type=D"
    },
    {
     "filed": "20261222",
@@ -4644,32 +4566,6 @@
     "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2167799&type=D"
    },
    {
-    "filed": "20261218",
-    "cik": "2170238",
-    "name": "Dash 2 Dynamics, Inc.",
-    "city": "MCLEAN",
-    "state": "VA",
-    "industry": "Other Technology",
-    "amount": 1476666.0,
-    "first_raise": true,
-    "quality_pct": 0.489,
-    "p_growth20": 0.0567,
-    "p_exit": 0.0341,
-    "cheap_half": true,
-    "rule_pick": false,
-    "signals": {
-     "vc_director": 1,
-     "serial_exec": 1,
-     "exec_prior_scaleup": 0,
-     "board_pro": 1,
-     "hub": 0,
-     "de_out_of_state": 1,
-     "broker": 0,
-     "rule506c": 0
-    },
-    "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2170238&type=D"
-   },
-   {
     "filed": "20261223",
     "cik": "2057250",
     "name": "Cowrie Pro, Inc.",
@@ -4720,58 +4616,6 @@
      "rule506c": 0
     },
     "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2167799&type=D"
-   },
-   {
-    "filed": "20261218",
-    "cik": "2171203",
-    "name": "Paragility, Inc.",
-    "city": "CHICAGO",
-    "state": "IL",
-    "industry": "Other Technology",
-    "amount": 500000.0,
-    "first_raise": true,
-    "quality_pct": 0.453,
-    "p_growth20": 0.0249,
-    "p_exit": 0.0247,
-    "cheap_half": true,
-    "rule_pick": false,
-    "signals": {
-     "vc_director": 0,
-     "serial_exec": 1,
-     "exec_prior_scaleup": 1,
-     "board_pro": 1,
-     "hub": 0,
-     "de_out_of_state": 1,
-     "broker": 0,
-     "rule506c": 0
-    },
-    "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2171203&type=D"
-   },
-   {
-    "filed": "20261218",
-    "cik": "2166089",
-    "name": "Wheelhouse Associates, Inc.",
-    "city": "WAYNE",
-    "state": "PA",
-    "industry": "Other",
-    "amount": 2550000.0,
-    "first_raise": true,
-    "quality_pct": 0.447,
-    "p_growth20": 0.0939,
-    "p_exit": 0.0313,
-    "cheap_half": false,
-    "rule_pick": false,
-    "signals": {
-     "vc_director": 1,
-     "serial_exec": 1,
-     "exec_prior_scaleup": 0,
-     "board_pro": 1,
-     "hub": 0,
-     "de_out_of_state": 1,
-     "broker": 0,
-     "rule506c": 0
-    },
-    "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2166089&type=D"
    },
    {
     "filed": "20261223",
@@ -4878,32 +4722,6 @@
     "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2080584&type=D"
    },
    {
-    "filed": "20261218",
-    "cik": "1987157",
-    "name": "Pace Surgical, Inc.",
-    "city": "MALVERN",
-    "state": "PA",
-    "industry": "Other Health Care",
-    "amount": 500000.0,
-    "first_raise": false,
-    "quality_pct": 0.366,
-    "p_growth20": 0.0286,
-    "p_exit": 0.0186,
-    "cheap_half": true,
-    "rule_pick": false,
-    "signals": {
-     "vc_director": 1,
-     "serial_exec": 1,
-     "exec_prior_scaleup": 1,
-     "board_pro": 1,
-     "hub": 0,
-     "de_out_of_state": 1,
-     "broker": 0,
-     "rule506c": 0
-    },
-    "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1987157&type=D"
-   },
-   {
     "filed": "20261223",
     "cik": "2171384",
     "name": "Point01 Biosciences Inc.",
@@ -4928,32 +4746,6 @@
      "rule506c": 0
     },
     "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2171384&type=D"
-   },
-   {
-    "filed": "20261218",
-    "cik": "2171155",
-    "name": "ROOSTR INC",
-    "city": "San Diego",
-    "state": "CA",
-    "industry": "Other Technology",
-    "amount": 250000.0,
-    "first_raise": true,
-    "quality_pct": 0.306,
-    "p_growth20": 0.0155,
-    "p_exit": 0.0177,
-    "cheap_half": true,
-    "rule_pick": false,
-    "signals": {
-     "vc_director": 0,
-     "serial_exec": 1,
-     "exec_prior_scaleup": 0,
-     "board_pro": 0,
-     "hub": 0,
-     "de_out_of_state": 1,
-     "broker": 0,
-     "rule506c": 0
-    },
-    "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2171155&type=D"
    },
    {
     "filed": "20261222",
@@ -5110,32 +4902,6 @@
      "rule506c": 0
     },
     "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2170185&type=D"
-   },
-   {
-    "filed": "20261218",
-    "cik": "2171245",
-    "name": "Averion Analytics Inc.",
-    "city": "CHICAGO",
-    "state": "IL",
-    "industry": "Other Technology",
-    "amount": 200000.0,
-    "first_raise": true,
-    "quality_pct": 0.243,
-    "p_growth20": 0.0085,
-    "p_exit": 0.014,
-    "cheap_half": true,
-    "rule_pick": false,
-    "signals": {
-     "vc_director": 0,
-     "serial_exec": 0,
-     "exec_prior_scaleup": 0,
-     "board_pro": 0,
-     "hub": 0,
-     "de_out_of_state": 1,
-     "broker": 0,
-     "rule506c": 0
-    },
-    "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2171245&type=D"
    },
    {
     "filed": "20261223",
