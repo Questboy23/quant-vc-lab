@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-29T14:32:33.019561+00:00",
+ "generated": "2026-12-30T14:31:44.680704+00:00",
  "assumptions": {
   "floor": 2000000.0,
   "ipo_value": 500000000.0,
@@ -4304,29 +4304,29 @@
   "note": "HOLDOUT ALREADY SPENT - this is the cached single-touch result, not a re-run."
  },
  "live": {
-  "generated": "2026-12-29T14:32:30.307081+00:00",
+  "generated": "2026-12-30T14:31:41.332440+00:00",
   "model": "round-4 Form D model",
   "days": [
+   "2026-12-29",
    "2026-12-28",
    "2026-12-25",
    "2026-12-24",
-   "2026-12-23",
-   "2026-12-22"
+   "2026-12-23"
   ],
-  "filings_seen": 712,
-  "scored": 41,
+  "filings_seen": 445,
+  "scored": 31,
   "rule_picks": 3,
   "dropped": {
-   "fund_like": 414,
+   "fund_like": 228,
    "parse_failed": 0,
    "amendment": 0,
-   "not_startup": 244,
-   "size_out_of_range": 13,
-   "not_first_raise": 14
+   "not_startup": 175,
+   "size_out_of_range": 11,
+   "not_first_raise": 9
   },
   "fetch": {
-   "calls": 303,
-   "failed": 2,
+   "calls": 222,
+   "failed": 3,
    "throttled_429": 0
   },
   "rule": "first Form D, raise below $2.0M, quality score in the top half",
@@ -4410,32 +4410,6 @@
     "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2171993&type=D"
    },
    {
-    "filed": "20261222",
-    "cik": "2064003",
-    "name": "Vardera Labs Inc.",
-    "city": "Boston",
-    "state": "MA",
-    "industry": "Other Technology",
-    "amount": 1265673.0,
-    "first_raise": false,
-    "quality_pct": 0.896,
-    "p_growth20": 0.0975,
-    "p_exit": 0.0432,
-    "cheap_half": true,
-    "rule_pick": false,
-    "signals": {
-     "vc_director": 1,
-     "serial_exec": 1,
-     "exec_prior_scaleup": 0,
-     "board_pro": 1,
-     "hub": 1,
-     "de_out_of_state": 1,
-     "broker": 0,
-     "rule506c": 0
-    },
-    "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2064003&type=D"
-   },
-   {
     "filed": "20261228",
     "cik": "2168794",
     "name": "Infercloud, Inc.",
@@ -4488,32 +4462,6 @@
     "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2172055&type=D"
    },
    {
-    "filed": "20261222",
-    "cik": "2083534",
-    "name": "Cadenza Bio, Inc.",
-    "city": "Oklahoma City",
-    "state": "OK",
-    "industry": "Biotechnology",
-    "amount": 1023266.0,
-    "first_raise": false,
-    "quality_pct": 0.787,
-    "p_growth20": 0.0508,
-    "p_exit": 0.0483,
-    "cheap_half": true,
-    "rule_pick": false,
-    "signals": {
-     "vc_director": 0,
-     "serial_exec": 1,
-     "exec_prior_scaleup": 0,
-     "board_pro": 0,
-     "hub": 0,
-     "de_out_of_state": 1,
-     "broker": 0,
-     "rule506c": 0
-    },
-    "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2083534&type=D"
-   },
-   {
     "filed": "20261228",
     "cik": "2052932",
     "name": "FS2 Business, Inc.",
@@ -4538,32 +4486,6 @@
      "rule506c": 0
     },
     "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2052932&type=D"
-   },
-   {
-    "filed": "20261222",
-    "cik": "2066836",
-    "name": "Conexeu Sciences Inc.",
-    "city": "RENO",
-    "state": "NV",
-    "industry": "Biotechnology",
-    "amount": 175722.0,
-    "first_raise": false,
-    "quality_pct": 0.711,
-    "p_growth20": 0.0156,
-    "p_exit": 0.0453,
-    "cheap_half": true,
-    "rule_pick": false,
-    "signals": {
-     "vc_director": 0,
-     "serial_exec": 1,
-     "exec_prior_scaleup": 1,
-     "board_pro": 1,
-     "hub": 0,
-     "de_out_of_state": 0,
-     "broker": 0,
-     "rule506c": 0
-    },
-    "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2066836&type=D"
    },
    {
     "filed": "20261223",
@@ -4852,32 +4774,6 @@
     "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2171384&type=D"
    },
    {
-    "filed": "20261222",
-    "cik": "2169258",
-    "name": "World of Hurt Inc.",
-    "city": "GLENDALE",
-    "state": "CA",
-    "industry": "Other Health Care",
-    "amount": 225000.0,
-    "first_raise": true,
-    "quality_pct": 0.29,
-    "p_growth20": 0.015,
-    "p_exit": 0.0129,
-    "cheap_half": true,
-    "rule_pick": false,
-    "signals": {
-     "vc_director": 0,
-     "serial_exec": 1,
-     "exec_prior_scaleup": 0,
-     "board_pro": 0,
-     "hub": 0,
-     "de_out_of_state": 1,
-     "broker": 0,
-     "rule506c": 0
-    },
-    "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2169258&type=D"
-   },
-   {
     "filed": "20261223",
     "cik": "2170934",
     "name": "Key Ortho, Inc.",
@@ -5060,58 +4956,6 @@
     "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2171456&type=D"
    },
    {
-    "filed": "20261222",
-    "cik": "1916162",
-    "name": "Horne Technologies, Inc.",
-    "city": "LONGMONT",
-    "state": "CO",
-    "industry": "Other Technology",
-    "amount": 3042818.0,
-    "first_raise": false,
-    "quality_pct": 0.235,
-    "p_growth20": 0.0672,
-    "p_exit": 0.0303,
-    "cheap_half": false,
-    "rule_pick": false,
-    "signals": {
-     "vc_director": 1,
-     "serial_exec": 0,
-     "exec_prior_scaleup": 0,
-     "board_pro": 1,
-     "hub": 0,
-     "de_out_of_state": 1,
-     "broker": 0,
-     "rule506c": 0
-    },
-    "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1916162&type=D"
-   },
-   {
-    "filed": "20261222",
-    "cik": "2168284",
-    "name": "Helios Core Holding, Inc.",
-    "city": "NOVI",
-    "state": "MI",
-    "industry": "Other Technology",
-    "amount": 250000.0,
-    "first_raise": true,
-    "quality_pct": 0.208,
-    "p_growth20": 0.0116,
-    "p_exit": 0.0121,
-    "cheap_half": true,
-    "rule_pick": false,
-    "signals": {
-     "vc_director": 0,
-     "serial_exec": 0,
-     "exec_prior_scaleup": 0,
-     "board_pro": 0,
-     "hub": 0,
-     "de_out_of_state": 1,
-     "broker": 0,
-     "rule506c": 0
-    },
-    "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2168284&type=D"
-   },
-   {
     "filed": "20261223",
     "cik": "2171700",
     "name": "Springphy AI, Inc.",
@@ -5136,32 +4980,6 @@
      "rule506c": 0
     },
     "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2171700&type=D"
-   },
-   {
-    "filed": "20261222",
-    "cik": "2166093",
-    "name": "Affiniti Solutions, Inc.",
-    "city": "Cuyahoga Falls",
-    "state": "OH",
-    "industry": "Other Technology",
-    "amount": 211689.0,
-    "first_raise": true,
-    "quality_pct": 0.166,
-    "p_growth20": 0.0098,
-    "p_exit": 0.0136,
-    "cheap_half": true,
-    "rule_pick": false,
-    "signals": {
-     "vc_director": 1,
-     "serial_exec": 1,
-     "exec_prior_scaleup": 1,
-     "board_pro": 1,
-     "hub": 0,
-     "de_out_of_state": 1,
-     "broker": 0,
-     "rule506c": 0
-    },
-    "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2166093&type=D"
    },
    {
     "filed": "20261223",
@@ -5214,32 +5032,6 @@
      "rule506c": 0
     },
     "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2170451&type=D"
-   },
-   {
-    "filed": "20261222",
-    "cik": "2126993",
-    "name": "Wealth Building Technologies, Inc.",
-    "city": "ATLANTA",
-    "state": "GA",
-    "industry": "Other Technology",
-    "amount": 4983500.0,
-    "first_raise": false,
-    "quality_pct": 0.135,
-    "p_growth20": 0.0836,
-    "p_exit": 0.0209,
-    "cheap_half": false,
-    "rule_pick": false,
-    "signals": {
-     "vc_director": 0,
-     "serial_exec": 1,
-     "exec_prior_scaleup": 0,
-     "board_pro": 1,
-     "hub": 0,
-     "de_out_of_state": 1,
-     "broker": 0,
-     "rule506c": 0
-    },
-    "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2126993&type=D"
    },
    {
     "filed": "20261223",
@@ -5318,58 +5110,6 @@
      "rule506c": 0
     },
     "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2092186&type=D"
-   },
-   {
-    "filed": "20261222",
-    "cik": "2013107",
-    "name": "Members Mobile Inc.",
-    "city": "BROOMFIELD",
-    "state": "CO",
-    "industry": "Telecommunications",
-    "amount": 2250000.0,
-    "first_raise": true,
-    "quality_pct": 0.098,
-    "p_growth20": 0.0259,
-    "p_exit": 0.0303,
-    "cheap_half": false,
-    "rule_pick": false,
-    "signals": {
-     "vc_director": 0,
-     "serial_exec": 1,
-     "exec_prior_scaleup": 0,
-     "board_pro": 0,
-     "hub": 0,
-     "de_out_of_state": 1,
-     "broker": 1,
-     "rule506c": 0
-    },
-    "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2013107&type=D"
-   },
-   {
-    "filed": "20261222",
-    "cik": "2170317",
-    "name": "Triple 8 Mines, Inc.",
-    "city": "SHERIDAN",
-    "state": "WY",
-    "industry": "Other",
-    "amount": 500025.0,
-    "first_raise": true,
-    "quality_pct": 0.047,
-    "p_growth20": 0.0104,
-    "p_exit": 0.0098,
-    "cheap_half": true,
-    "rule_pick": false,
-    "signals": {
-     "vc_director": 0,
-     "serial_exec": 0,
-     "exec_prior_scaleup": 0,
-     "board_pro": 0,
-     "hub": 0,
-     "de_out_of_state": 0,
-     "broker": 0,
-     "rule506c": 1
-    },
-    "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2170317&type=D"
    },
    {
     "filed": "20261228",
