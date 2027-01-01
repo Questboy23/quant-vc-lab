@@ -1,27 +1,27 @@
 {
- "generated": "2026-12-31T14:32:00.890960+00:00",
+ "generated": "2027-01-01T14:32:40.528614+00:00",
  "model": "round-4 Form D model",
  "days": [
+  "2026-12-31",
   "2026-12-30",
   "2026-12-29",
   "2026-12-28",
-  "2026-12-25",
-  "2026-12-24"
+  "2026-12-25"
  ],
- "filings_seen": 667,
- "scored": 34,
+ "filings_seen": 812,
+ "scored": 44,
  "rule_picks": 8,
  "dropped": {
-  "fund_like": 363,
+  "fund_like": 443,
   "parse_failed": 0,
   "amendment": 0,
-  "not_startup": 256,
-  "size_out_of_range": 14,
-  "not_first_raise": 5
+  "not_startup": 310,
+  "size_out_of_range": 15,
+  "not_first_raise": 8
  },
  "fetch": {
-  "calls": 309,
-  "failed": 2,
+  "calls": 374,
+  "failed": 1,
   "throttled_429": 0
  },
  "rule": "first Form D, raise below $2.0M, quality score in the top half",
@@ -313,6 +313,32 @@
    "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2172055&type=D"
   },
   {
+   "filed": "20261231",
+   "cik": "2172715",
+   "name": "Eagle AI Corp.",
+   "city": "NEW YORK",
+   "state": "NY",
+   "industry": "Other Technology",
+   "amount": 4999999.0,
+   "first_raise": true,
+   "quality_pct": 0.783,
+   "p_growth20": 0.195,
+   "p_exit": 0.0325,
+   "cheap_half": false,
+   "rule_pick": false,
+   "signals": {
+    "vc_director": 0,
+    "serial_exec": 0,
+    "exec_prior_scaleup": 0,
+    "board_pro": 0,
+    "hub": 1,
+    "de_out_of_state": 1,
+    "broker": 0,
+    "rule506c": 0
+   },
+   "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2172715&type=D"
+  },
+  {
    "filed": "20261228",
    "cik": "2052932",
    "name": "FS2 Business, Inc.",
@@ -469,6 +495,32 @@
    "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2157294&type=D"
   },
   {
+   "filed": "20261231",
+   "cik": "2016773",
+   "name": "Mindset Medical, Inc.",
+   "city": "PHOENIX",
+   "state": "AZ",
+   "industry": "Other Health Care",
+   "amount": 2935801.0,
+   "first_raise": false,
+   "quality_pct": 0.416,
+   "p_growth20": 0.1117,
+   "p_exit": 0.0256,
+   "cheap_half": false,
+   "rule_pick": false,
+   "signals": {
+    "vc_director": 1,
+    "serial_exec": 1,
+    "exec_prior_scaleup": 0,
+    "board_pro": 1,
+    "hub": 0,
+    "de_out_of_state": 1,
+    "broker": 0,
+    "rule506c": 0
+   },
+   "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2016773&type=D"
+  },
+  {
    "filed": "20261230",
    "cik": "2172122",
    "name": "forEVA Inc.",
@@ -547,6 +599,32 @@
    "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2172193&type=D"
   },
   {
+   "filed": "20261231",
+   "cik": "2172608",
+   "name": "Claims Concierge Inc.",
+   "city": "ATLANTA",
+   "state": "GA",
+   "industry": "Other Technology",
+   "amount": 3099999.0,
+   "first_raise": true,
+   "quality_pct": 0.357,
+   "p_growth20": 0.081,
+   "p_exit": 0.0283,
+   "cheap_half": false,
+   "rule_pick": false,
+   "signals": {
+    "vc_director": 0,
+    "serial_exec": 0,
+    "exec_prior_scaleup": 0,
+    "board_pro": 0,
+    "hub": 0,
+    "de_out_of_state": 1,
+    "broker": 0,
+    "rule506c": 0
+   },
+   "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2172608&type=D"
+  },
+  {
    "filed": "20261229",
    "cik": "2171398",
    "name": "EnKorp, Inc.",
@@ -623,6 +701,58 @@
     "rule506c": 0
    },
    "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2171725&type=D"
+  },
+  {
+   "filed": "20261231",
+   "cik": "2130464",
+   "name": "Vessel Wave Technologies, Inc.",
+   "city": "MT. PLEASANT",
+   "state": "SC",
+   "industry": "Biotechnology",
+   "amount": 616500.0,
+   "first_raise": true,
+   "quality_pct": 0.282,
+   "p_growth20": 0.0181,
+   "p_exit": 0.021,
+   "cheap_half": true,
+   "rule_pick": false,
+   "signals": {
+    "vc_director": 0,
+    "serial_exec": 0,
+    "exec_prior_scaleup": 0,
+    "board_pro": 0,
+    "hub": 0,
+    "de_out_of_state": 1,
+    "broker": 0,
+    "rule506c": 0
+   },
+   "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2130464&type=D"
+  },
+  {
+   "filed": "20261231",
+   "cik": "2140509",
+   "name": "REVOBOTS INC",
+   "city": "PORTLAND",
+   "state": "OR",
+   "industry": "Other Technology",
+   "amount": 200000.0,
+   "first_raise": false,
+   "quality_pct": 0.268,
+   "p_growth20": 0.0097,
+   "p_exit": 0.0151,
+   "cheap_half": true,
+   "rule_pick": false,
+   "signals": {
+    "vc_director": 0,
+    "serial_exec": 1,
+    "exec_prior_scaleup": 1,
+    "board_pro": 0,
+    "hub": 0,
+    "de_out_of_state": 1,
+    "broker": 0,
+    "rule506c": 0
+   },
+   "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2140509&type=D"
   },
   {
    "filed": "20261229",
@@ -755,6 +885,32 @@
    "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2172433&type=D"
   },
   {
+   "filed": "20261231",
+   "cik": "2171976",
+   "name": "Stoopa AI, Inc.",
+   "city": "CUMMING",
+   "state": "GA",
+   "industry": "Other Technology",
+   "amount": 774999.0,
+   "first_raise": true,
+   "quality_pct": 0.231,
+   "p_growth20": 0.0397,
+   "p_exit": 0.0155,
+   "cheap_half": true,
+   "rule_pick": false,
+   "signals": {
+    "vc_director": 0,
+    "serial_exec": 0,
+    "exec_prior_scaleup": 0,
+    "board_pro": 0,
+    "hub": 0,
+    "de_out_of_state": 1,
+    "broker": 0,
+    "rule506c": 0
+   },
+   "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2171976&type=D"
+  },
+  {
    "filed": "20261230",
    "cik": "2172094",
    "name": "Drovar, Inc.",
@@ -805,6 +961,84 @@
     "rule506c": 0
    },
    "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2172611&type=D"
+  },
+  {
+   "filed": "20261231",
+   "cik": "2171317",
+   "name": "Darkshift Inc.",
+   "city": "ERIE",
+   "state": "CO",
+   "industry": "Other Technology",
+   "amount": 110000.0,
+   "first_raise": true,
+   "quality_pct": 0.179,
+   "p_growth20": 0.0048,
+   "p_exit": 0.0133,
+   "cheap_half": true,
+   "rule_pick": false,
+   "signals": {
+    "vc_director": 0,
+    "serial_exec": 0,
+    "exec_prior_scaleup": 0,
+    "board_pro": 0,
+    "hub": 0,
+    "de_out_of_state": 1,
+    "broker": 0,
+    "rule506c": 0
+   },
+   "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2171317&type=D"
+  },
+  {
+   "filed": "20261231",
+   "cik": "2172626",
+   "name": "Scylos Inc.",
+   "city": "LAS VEGAS",
+   "state": "NV",
+   "industry": "Other Technology",
+   "amount": 1891026.0,
+   "first_raise": true,
+   "quality_pct": 0.169,
+   "p_growth20": 0.0326,
+   "p_exit": 0.0251,
+   "cheap_half": true,
+   "rule_pick": false,
+   "signals": {
+    "vc_director": 0,
+    "serial_exec": 0,
+    "exec_prior_scaleup": 0,
+    "board_pro": 0,
+    "hub": 0,
+    "de_out_of_state": 0,
+    "broker": 0,
+    "rule506c": 0
+   },
+   "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2172626&type=D"
+  },
+  {
+   "filed": "20261231",
+   "cik": "2083520",
+   "name": "Green Steel Environmental, Inc.",
+   "city": "BOULDER",
+   "state": "CO",
+   "industry": "Environmental Services",
+   "amount": 657988.0,
+   "first_raise": false,
+   "quality_pct": 0.132,
+   "p_growth20": 0.0243,
+   "p_exit": 0.0165,
+   "cheap_half": true,
+   "rule_pick": false,
+   "signals": {
+    "vc_director": 0,
+    "serial_exec": 1,
+    "exec_prior_scaleup": 0,
+    "board_pro": 0,
+    "hub": 0,
+    "de_out_of_state": 1,
+    "broker": 0,
+    "rule506c": 0
+   },
+   "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2083520&type=D"
   },
   {
    "filed": "20261228",
@@ -909,6 +1143,32 @@
     "rule506c": 0
    },
    "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2171697&type=D"
+  },
+  {
+   "filed": "20261231",
+   "cik": "2071366",
+   "name": "Consuming Carbon Corp",
+   "city": "NEWARK",
+   "state": "DE",
+   "industry": "Environmental Services",
+   "amount": 555000.0,
+   "first_raise": true,
+   "quality_pct": 0.003,
+   "p_growth20": 0.0077,
+   "p_exit": 0.0093,
+   "cheap_half": true,
+   "rule_pick": false,
+   "signals": {
+    "vc_director": 0,
+    "serial_exec": 0,
+    "exec_prior_scaleup": 0,
+    "board_pro": 0,
+    "hub": 0,
+    "de_out_of_state": 0,
+    "broker": 0,
+    "rule506c": 0
+   },
+   "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2071366&type=D"
   }
  ]
 }
