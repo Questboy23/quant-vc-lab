@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01T14:32:43.623249+00:00",
+ "generated": "2027-01-02T14:36:31.921761+00:00",
  "assumptions": {
   "floor": 2000000.0,
   "ipo_value": 500000000.0,
@@ -4304,14 +4304,14 @@
   "note": "HOLDOUT ALREADY SPENT - this is the cached single-touch result, not a re-run."
  },
  "live": {
-  "generated": "2027-01-01T14:32:40.528614+00:00",
+  "generated": "2027-01-02T14:36:29.142750+00:00",
   "model": "round-4 Form D model",
   "days": [
+   "2027-01-01",
    "2026-12-31",
    "2026-12-30",
    "2026-12-29",
-   "2026-12-28",
-   "2026-12-25"
+   "2026-12-28"
   ],
   "filings_seen": 812,
   "scored": 44,
